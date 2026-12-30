@@ -2,6 +2,8 @@
 
 A mod for the [Galaxy on Fire 2 remake](https://github.com/JoppieToppie/Galaxy-on-Fire-2-Unity-Remake), by Jose and Claude.
 
+**Beta:** the six missions have not been played in order in a normal game yet. Please report any problems in the issues.
+
 ![A Grey fighter](vol_noor_fighters/preview.jpg)
 
 The Greys want to join the Mido Confederation, and the Nivelians want to stop them.
