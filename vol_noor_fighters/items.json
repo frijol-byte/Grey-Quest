@@ -1,0 +1,66 @@
+[
+  {
+    "id": "siege_extinctor",
+    "base": 48,
+    "name": "Extinctor Launcher",
+    "description": "A warship's launcher for AMR Extinctor nukes. It is too large for any fighter.",
+    "techLevel": 10,
+    "occurrence": 0,
+    "price": [
+      2000000,
+      2200000
+    ],
+    "stats": {
+      "damage": 400,
+      "reloadMs": 28000,
+      "speed": 11,
+      "lifetimeMs": 12000,
+      "automatic": 1,
+      "missiles": 1,
+      "blastRadius": 10000,
+      "echoDelayMs": 50,
+      "echoPercent": 1,
+      "echoRadius": 10000,
+      "echoExplosion": 11,
+      "turretRange": 100000
+    },
+    "fx": {
+      "projectile": {
+        "item": 46
+      },
+      "shot": 46,
+      "shotLoops": false
+    }
+  },
+  {
+    "id": "siege_patala",
+    "base": 48,
+    "name": "Patala Launcher",
+    "description": "A warship's launcher that fires volleys of Patala warheads. It is too large for any fighter.",
+    "techLevel": 10,
+    "occurrence": 0,
+    "price": [
+      1500000,
+      1700000
+    ],
+    "stats": {
+      "damage": 40,
+      "reloadMs": 18000,
+      "speed": 20,
+      "lifetimeMs": 6000,
+      "automatic": 1,
+      "missiles": 1,
+      "salvoShots": 3,
+      "salvoCount": 2,
+      "salvoGapMs": 400,
+      "turretRange": 100000
+    },
+    "fx": {
+      "projectile": {
+        "item": 216
+      },
+      "shot": 216,
+      "shotLoops": false
+    }
+  }
+]

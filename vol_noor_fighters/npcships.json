@@ -1,0 +1,230 @@
+[
+  {
+    "id": "nivelian_battleship",
+    "kind": "capital",
+    "ship": "vol_noor_fighters:nivelian_battleship",
+    "name": "Nivelian Battleship",
+    "race": "nivelian",
+    "hostile": true,
+    "hullFactor": 0.6,
+    "gunFactor": 1,
+    "explosionScale": 14,
+    "hardpoints": [
+      {
+        "kind": "object",
+        "name": "Shield Generator",
+        "position": [
+          0,
+          1780,
+          42
+        ],
+        "model": "vol_noor_fighters:nivelian_generator",
+        "shields": true,
+        "stage": 1,
+        "hull": 2500
+      },
+      {
+        "kind": "object",
+        "name": "Shield Generator",
+        "position": [
+          0,
+          2480,
+          -4358
+        ],
+        "model": "vol_noor_fighters:nivelian_generator",
+        "shields": true,
+        "stage": 1,
+        "hull": 2500
+      },
+      {
+        "kind": "object",
+        "name": "Cannon Core",
+        "position": [
+          0,
+          -200,
+          10682
+        ],
+        "model": "vol_noor_fighters:nivelian_core",
+        "weakspot": 2.5,
+        "bonus": 0.3,
+        "stage": 2,
+        "hull": 4000
+      },
+      {
+        "kind": "turret",
+        "position": [
+          -6200,
+          945,
+          8042
+        ],
+        "item": 48,
+        "scale": 6.25
+      },
+      {
+        "kind": "turret",
+        "position": [
+          6200,
+          945,
+          8042
+        ],
+        "item": 48,
+        "scale": 6.25
+      },
+      {
+        "kind": "turret",
+        "position": [
+          -6400,
+          1381,
+          442
+        ],
+        "item": 47,
+        "scale": 7.25
+      },
+      {
+        "kind": "turret",
+        "position": [
+          6400,
+          1381,
+          442
+        ],
+        "item": 47,
+        "scale": 7.25
+      },
+      {
+        "kind": "turret",
+        "position": [
+          -6360,
+          -1614,
+          1642
+        ],
+        "item": 47,
+        "scale": 6.5,
+        "upsideDown": true
+      },
+      {
+        "kind": "turret",
+        "position": [
+          6360,
+          -1614,
+          1642
+        ],
+        "item": 47,
+        "scale": 6.5,
+        "upsideDown": true
+      },
+      {
+        "kind": "turret",
+        "position": [
+          -12680,
+          2349,
+          -7158
+        ],
+        "item": 47,
+        "scale": 5.25
+      },
+      {
+        "kind": "turret",
+        "position": [
+          12680,
+          2349,
+          -7158
+        ],
+        "item": 47,
+        "scale": 5.25
+      },
+      {
+        "kind": "turret",
+        "position": [
+          0,
+          1554,
+          4042
+        ],
+        "item": 48,
+        "scale": 6.5
+      },
+      {
+        "kind": "turret",
+        "position": [
+          0,
+          -2332,
+          -2358
+        ],
+        "item": 48,
+        "scale": 7.0,
+        "upsideDown": true
+      },
+      {
+        "kind": "turret",
+        "name": "Extinctor Launcher",
+        "position": [
+          0,
+          2860,
+          -16158
+        ],
+        "item": "vol_noor_fighters:siege_extinctor",
+        "scale": 8,
+        "hull": 3000
+      },
+      {
+        "kind": "turret",
+        "name": "Extinctor Launcher",
+        "position": [
+          0,
+          -1590,
+          2842
+        ],
+        "item": "vol_noor_fighters:siege_extinctor",
+        "scale": 8,
+        "hull": 3000,
+        "upsideDown": true
+      },
+      {
+        "kind": "turret",
+        "name": "Patala Launcher",
+        "position": [
+          -6000,
+          1160,
+          -9158
+        ],
+        "item": "vol_noor_fighters:siege_patala",
+        "scale": 7,
+        "hull": 2000
+      },
+      {
+        "kind": "turret",
+        "name": "Patala Launcher",
+        "position": [
+          6000,
+          1160,
+          -9158
+        ],
+        "item": "vol_noor_fighters:siege_patala",
+        "scale": 7,
+        "hull": 2000
+      }
+    ],
+    "escorts": {
+      "count": 0
+    },
+    "loot": {
+      "items": [
+        {
+          "item": 113,
+          "amount": [
+            6,
+            10
+          ]
+        },
+        {
+          "item": 48,
+          "chance": 50
+        }
+      ],
+      "cargoRolls": [
+        1,
+        2
+      ]
+    },
+    "spawn": {}
+  }
+]

@@ -1,0 +1,217 @@
+{
+  "format": "gof2mission",
+  "kind": "mission",
+  "title": "Salvage Rights",
+  "client": "Khador as Engineer Ilnor",
+  "offer": "One of the Nivelian supply ships from the ambush is still drifting near Kallsta Omba. I need the drive logs from its computer. Can you get them for me?",
+  "stations": [
+    "vol_noor_fighters:sanctuary"
+  ],
+  "chance": 100,
+  "startsWhen": "quest(grey_act1) == 2",
+  "once": true,
+  "reward": 45000,
+  "variables": [
+    {
+      "name": "hacked",
+      "value": 0
+    },
+    {
+      "name": "team",
+      "value": 0
+    }
+  ],
+  "steps": [
+    {
+      "type": "dialog",
+      "pages": [
+        {
+          "speaker": "Khador as Engineer Ilnor",
+          "text": "Mr. Maxwell. My name is Ilnor, I am the engineer here at Sanctuary. The Envoy told me how you dealt with the ambush."
+        },
+        {
+          "speaker": "player",
+          "text": "Glad I could help. What do you need?"
+        },
+        {
+          "speaker": "Khador as Engineer Ilnor",
+          "text": "The interceptors that attacked us flew very much like our own ships. I would like to know why. Their supply freighter was hit during the fight and is still in orbit of Kallsta Omba. Please dock with the wreck and copy the drive logs."
+        },
+        {
+          "speaker": "player",
+          "text": "And the Nivelians just left it there?"
+        },
+        {
+          "speaker": "Khador as Engineer Ilnor",
+          "text": "They will send a recovery team soon, so please hurry. And do not mention this to the Envoy yet. The negotiations are at a delicate stage."
+        }
+      ]
+    },
+    {
+      "type": "questorbit",
+      "station": 20,
+      "on": true
+    },
+    {
+      "type": "on",
+      "trigger": "hacked",
+      "station": 20,
+      "steps": [
+        {
+          "type": "set",
+          "variable": "hacked",
+          "value": "1"
+        },
+        {
+          "type": "timer",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "type": "while",
+      "condition": "hacked == 0",
+      "steps": [
+        {
+          "type": "goto",
+          "station": 20,
+          "dock": false,
+          "objective": "Find the Nivelian wreck in orbit of Kallsta Omba"
+        },
+        {
+          "type": "waituntil",
+          "condition": "inspace and station == 20"
+        },
+        {
+          "type": "wreck",
+          "race": "nivelian",
+          "name": "Nivelian Wreck"
+        },
+        {
+          "type": "objective",
+          "text": "Dock with the wreck and hack its drive logs",
+          "station": 20
+        },
+        {
+          "type": "if",
+          "condition": "team == 0",
+          "then": [
+            {
+              "type": "radio",
+              "speaker": "Khador as Engineer Ilnor",
+              "text": "That is the wreck. I am picking up Nivelian radio traffic. Their recovery team will be here in about two minutes."
+            },
+            {
+              "type": "timer",
+              "seconds": 120,
+              "label": "Recovery team"
+            },
+            {
+              "type": "waituntil",
+              "condition": "hacked == 1 or docked or station != 20",
+              "timeout": 120
+            },
+            {
+              "type": "timer",
+              "stop": true
+            },
+            {
+              "type": "if",
+              "condition": "inspace and station == 20",
+              "then": [
+                {
+                  "type": "set",
+                  "variable": "team",
+                  "value": "1"
+                },
+                {
+                  "type": "radio",
+                  "speaker": "nivelian Recovery Lead",
+                  "text": "Unidentified ship, that wreck belongs to the Republic. You were warned. Open fire!"
+                },
+                {
+                  "type": "spawn",
+                  "ship": 4,
+                  "count": 3,
+                  "race": "nivelian",
+                  "behaviour": "enemy",
+                  "name": "Recovery Team"
+                }
+              ],
+              "else": []
+            }
+          ],
+          "else": []
+        },
+        {
+          "type": "waituntil",
+          "condition": "hacked == 1 or docked or station != 20"
+        }
+      ]
+    },
+    {
+      "type": "checkpoint",
+      "name": "logs_copied"
+    },
+    {
+      "type": "questorbit",
+      "station": 20,
+      "on": false
+    },
+    {
+      "type": "standing",
+      "race": "nivelian",
+      "amount": -5
+    },
+    {
+      "type": "radio",
+      "speaker": "Khador as Engineer Ilnor",
+      "text": "The logs are coming through now. Well done, Mr. Maxwell. Please bring them to me at Sanctuary."
+    },
+    {
+      "type": "goto",
+      "station": "vol_noor_fighters:sanctuary",
+      "dock": true,
+      "objective": "Bring the drive logs to Engineer Ilnor at Sanctuary"
+    },
+    {
+      "type": "standing",
+      "race": "vol_noor_fighters:grey",
+      "amount": 10
+    },
+    {
+      "type": "title",
+      "title": "Drive Logs Recovered",
+      "subtitle": "Ithar unlocked for purchase",
+      "seconds": 5
+    },
+    {
+      "type": "dialog",
+      "pages": [
+        {
+          "speaker": "Khador as Engineer Ilnor",
+          "text": "This is remarkable. The interceptors are using a Grey drive. The Nivelians must have captured one of our ships and copied it."
+        },
+        {
+          "speaker": "player",
+          "text": "I heard someone was selling modified Vol Noors in the Nesla system."
+        },
+        {
+          "speaker": "Khador as Engineer Ilnor",
+          "text": "Then that is where they are doing it. They have also made several improvements. With these logs I was able to upgrade one of our old interceptors, the Ithar. You can buy one here if you like."
+        },
+        {
+          "speaker": "player",
+          "text": "I'll take a look at it."
+        },
+        {
+          "speaker": "Khador as Engineer Ilnor",
+          "text": "There is more. The logs mention a research lab at Genoh. Please come and see me again when you have time."
+        }
+      ]
+    },
+    {
+      "type": "complete"
+    }
+  ]
+}

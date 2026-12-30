@@ -1,0 +1,286 @@
+{
+  "format": "gof2mission",
+  "kind": "mission",
+  "title": "A Core Matter",
+  "client": "Khador as Engineer Ilnor",
+  "offer": "The Nivelians have built a new power core for their copies of our ships. A convoy is taking it out of the Suteo system. I want you to intercept it at Anesa.",
+  "stations": [
+    "vol_noor_fighters:sanctuary"
+  ],
+  "chance": 100,
+  "startsWhen": "quest(grey_act2) == 2",
+  "once": true,
+  "reward": 180000,
+  "variables": [
+    {
+      "name": "hacked",
+      "value": 0
+    },
+    {
+      "name": "spared",
+      "value": 1
+    }
+  ],
+  "steps": [
+    {
+      "type": "dialog",
+      "pages": [
+        {
+          "speaker": "Khador as Engineer Ilnor",
+          "text": "I assume you have heard about the drones. The Nivelians know where we are, and they will attack sooner or later."
+        },
+        {
+          "speaker": "player",
+          "text": "So what's the plan?"
+        },
+        {
+          "speaker": "Khador as Engineer Ilnor",
+          "text": "Their research files describe a prototype power core. It is strong enough for our heavy gunship, which we could never finish. A freighter is about to leave Anesa with the core on board. Destroy its escort, then dock with the freighter and take the core."
+        },
+        {
+          "speaker": "player",
+          "text": "Won't that just make them angrier?"
+        },
+        {
+          "speaker": "Khador as Engineer Ilnor",
+          "text": "Probably. But we will need that ship when they come."
+        }
+      ]
+    },
+    {
+      "type": "questorbit",
+      "station": 2,
+      "on": true
+    },
+    {
+      "type": "on",
+      "trigger": "hacked",
+      "station": 2,
+      "steps": [
+        {
+          "type": "set",
+          "variable": "hacked",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "type": "goto",
+      "station": 2,
+      "dock": false,
+      "objective": "Intercept the convoy in orbit of Anesa"
+    },
+    {
+      "type": "radio",
+      "speaker": "nivelian Convoy Leader",
+      "text": "Unknown ship, you are interfering with a military convoy. Escorts, attack!"
+    },
+    {
+      "type": "fight",
+      "station": 2,
+      "name": "Convoy Escort",
+      "quiet": true,
+      "objective": "Destroy the convoy's escort",
+      "ships": [
+        {
+          "ship": 16,
+          "count": 2,
+          "race": "nivelian",
+          "behaviour": "enemy"
+        },
+        {
+          "ship": 4,
+          "count": 2,
+          "race": "nivelian",
+          "behaviour": "enemy"
+        },
+        {
+          "ship": 21,
+          "count": 1,
+          "race": "nivelian",
+          "behaviour": "enemy"
+        }
+      ]
+    },
+    {
+      "type": "checkpoint",
+      "name": "escort_down"
+    },
+    {
+      "type": "radio",
+      "speaker": "Khador as Engineer Ilnor",
+      "text": "The escort is destroyed and the freighter's engines are down. You can dock with it now."
+    },
+    {
+      "type": "while",
+      "condition": "hacked == 0",
+      "steps": [
+        {
+          "type": "goto",
+          "station": 2,
+          "dock": false,
+          "objective": "Return to the disabled freighter in orbit of Anesa"
+        },
+        {
+          "type": "waituntil",
+          "condition": "inspace and station == 2"
+        },
+        {
+          "type": "wreck",
+          "race": "nivelian",
+          "name": "Suteo Courier"
+        },
+        {
+          "type": "objective",
+          "text": "Dock with the freighter and hack its hold",
+          "station": 2
+        },
+        {
+          "type": "waituntil",
+          "condition": "hacked == 1 or docked or station != 2"
+        }
+      ]
+    },
+    {
+      "type": "checkpoint",
+      "name": "core_taken"
+    },
+    {
+      "type": "ask",
+      "speaker": "nivelian Captain Essahn",
+      "question": "You've got what you came for. We have a shuttle on board. Will you let my crew go?",
+      "seconds": 45,
+      "answers": [
+        {
+          "text": "Go. I only want the core.",
+          "steps": [
+            {
+              "type": "set",
+              "variable": "spared",
+              "value": "1"
+            }
+          ]
+        },
+        {
+          "text": "Go, but I'm taking the rest of the cargo.",
+          "steps": [
+            {
+              "type": "set",
+              "variable": "spared",
+              "value": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "if",
+      "condition": "spared == 1",
+      "then": [
+        {
+          "type": "standing",
+          "race": "nivelian",
+          "amount": -5
+        },
+        {
+          "type": "radio",
+          "speaker": "nivelian Captain Essahn",
+          "text": "Thank you. You should know that a strike wing is getting ready at Anesa. They hired pirates, too. They're going to Oren."
+        }
+      ],
+      "else": [
+        {
+          "type": "standing",
+          "race": "nivelian",
+          "amount": -15
+        },
+        {
+          "type": "reward",
+          "credits": 60000,
+          "title": "Convoy cargo"
+        },
+        {
+          "type": "radio",
+          "speaker": "nivelian Captain Essahn",
+          "text": "You're no better than a pirate! The Republic will hear about this."
+        }
+      ]
+    },
+    {
+      "type": "questorbit",
+      "station": 2,
+      "on": false
+    },
+    {
+      "type": "goto",
+      "station": "vol_noor_fighters:sanctuary",
+      "dock": true,
+      "objective": "Bring the power core to Engineer Ilnor at Sanctuary"
+    },
+    {
+      "type": "standing",
+      "race": "vol_noor_fighters:grey",
+      "amount": 15
+    },
+    {
+      "type": "title",
+      "title": "Power Core Secured",
+      "subtitle": "Dorrun unlocked for purchase",
+      "seconds": 5
+    },
+    {
+      "type": "if",
+      "condition": "spared == 1",
+      "then": [
+        {
+          "type": "dialog",
+          "pages": [
+            {
+              "speaker": "player",
+              "text": "The freighter's captain told me something. The Nivelians are about to attack Oren, and they've hired pirates."
+            },
+            {
+              "speaker": "Khador as Engineer Ilnor",
+              "text": "Then we do not have much time. I will warn the Envoy."
+            }
+          ]
+        }
+      ],
+      "else": [
+        {
+          "type": "dialog",
+          "pages": [
+            {
+              "speaker": "player",
+              "text": "The Nivelians aren't going to forget this one."
+            },
+            {
+              "speaker": "Khador as Engineer Ilnor",
+              "text": "No. I expect they will attack soon. I will warn the Envoy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "dialog",
+      "pages": [
+        {
+          "speaker": "Khador as Engineer Ilnor",
+          "text": "The core works perfectly. With it, the Dorrun is finally ready. It has four cannons, a turret and a large cargo hold. You can buy one here."
+        },
+        {
+          "speaker": "player",
+          "text": "Let's hope we're ready before they get here."
+        },
+        {
+          "speaker": "Khador as Engineer Ilnor",
+          "text": "I hope so too, Mr. Maxwell. Thank you for everything."
+        }
+      ]
+    },
+    {
+      "type": "complete"
+    }
+  ]
+}

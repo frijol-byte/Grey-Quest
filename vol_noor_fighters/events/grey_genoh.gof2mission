@@ -1,0 +1,617 @@
+{
+  "format": "gof2mission",
+  "kind": "mission",
+  "title": "The Genoh Job",
+  "client": "Khador as Engineer Ilnor",
+  "offer": "The Nivelians are studying our ships at a research lab at Genoh, in the Nesla system. I need a copy of their data. It will be dangerous, but I will pay you well.",
+  "stations": [
+    "vol_noor_fighters:sanctuary"
+  ],
+  "chance": 100,
+  "startsWhen": "quest(grey_salvage) == 2",
+  "once": true,
+  "reward": 85000,
+  "variables": [
+    {
+      "name": "data",
+      "value": 0
+    },
+    {
+      "name": "alarm",
+      "value": 0
+    },
+    {
+      "name": "c1",
+      "value": 0
+    },
+    {
+      "name": "c2",
+      "value": 0
+    },
+    {
+      "name": "c3",
+      "value": 0
+    }
+  ],
+  "steps": [
+    {
+      "type": "dialog",
+      "pages": [
+        {
+          "speaker": "Khador as Engineer Ilnor",
+          "text": "The lab stores its data in three relays in orbit of Genoh. Fly close to each relay and your computer will copy the contents."
+        },
+        {
+          "speaker": "player",
+          "text": "That sounds too easy. What about security?"
+        },
+        {
+          "speaker": "Khador as Engineer Ilnor",
+          "text": "There are three sensor buoys between the relays. Keep at least five hundred meters away from them and nobody will notice you. Do not use the autopilot there. It flies in a straight line and could take you right past a buoy."
+        },
+        {
+          "speaker": "player",
+          "text": "What happens if they do spot me?"
+        },
+        {
+          "speaker": "Khador as Engineer Ilnor",
+          "text": "The patrols will attack, and reinforcements will arrive ninety seconds later. Please try to avoid that."
+        }
+      ]
+    },
+    {
+      "type": "questorbit",
+      "station": 85,
+      "on": true
+    },
+    {
+      "type": "pickup",
+      "action": "show",
+      "station": 85,
+      "at": "0 8000 52000",
+      "name": "Sensor Buoy 1"
+    },
+    {
+      "type": "on",
+      "trigger": "near",
+      "station": 85,
+      "at": "0 8000 52000",
+      "radius": 450,
+      "steps": [
+        {
+          "type": "if",
+          "condition": "alarm == 0 and data < 3",
+          "then": [
+            {
+              "type": "set",
+              "variable": "alarm",
+              "value": "1"
+            },
+            {
+              "type": "sound",
+              "sound": "alarm"
+            },
+            {
+              "type": "radio",
+              "speaker": "nivelian Genoh Control",
+              "text": "Sensor contact near the data relays! All patrols, intercept that ship!"
+            },
+            {
+              "type": "provoke",
+              "race": "nivelian"
+            },
+            {
+              "type": "spawn",
+              "ship": 18,
+              "count": 2,
+              "race": "nivelian",
+              "behaviour": "enemy",
+              "name": "Genoh Security"
+            },
+            {
+              "type": "timer",
+              "seconds": 90,
+              "label": "Reinforcements"
+            },
+            {
+              "type": "waituntil",
+              "condition": "docked or station != 85",
+              "timeout": 90
+            },
+            {
+              "type": "timer",
+              "stop": true
+            },
+            {
+              "type": "if",
+              "condition": "inspace and station == 85",
+              "then": [
+                {
+                  "type": "radio",
+                  "speaker": "nivelian Genoh Control",
+                  "text": "The strike wing has arrived. Open fire!"
+                },
+                {
+                  "type": "spawn",
+                  "ship": 21,
+                  "count": 1,
+                  "race": "nivelian",
+                  "behaviour": "enemy",
+                  "name": "Genoh Strike Wing"
+                },
+                {
+                  "type": "spawn",
+                  "ship": 43,
+                  "count": 2,
+                  "race": "nivelian",
+                  "behaviour": "enemy",
+                  "name": "Genoh Strike Wing"
+                }
+              ],
+              "else": []
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "type": "pickup",
+      "action": "show",
+      "station": 85,
+      "at": "22000 11000 75000",
+      "name": "Sensor Buoy 2"
+    },
+    {
+      "type": "on",
+      "trigger": "near",
+      "station": 85,
+      "at": "22000 11000 75000",
+      "radius": 450,
+      "steps": [
+        {
+          "type": "if",
+          "condition": "alarm == 0 and data < 3",
+          "then": [
+            {
+              "type": "set",
+              "variable": "alarm",
+              "value": "1"
+            },
+            {
+              "type": "sound",
+              "sound": "alarm"
+            },
+            {
+              "type": "radio",
+              "speaker": "nivelian Genoh Control",
+              "text": "Sensor contact near the data relays! All patrols, intercept that ship!"
+            },
+            {
+              "type": "provoke",
+              "race": "nivelian"
+            },
+            {
+              "type": "spawn",
+              "ship": 18,
+              "count": 2,
+              "race": "nivelian",
+              "behaviour": "enemy",
+              "name": "Genoh Security"
+            },
+            {
+              "type": "timer",
+              "seconds": 90,
+              "label": "Reinforcements"
+            },
+            {
+              "type": "waituntil",
+              "condition": "docked or station != 85",
+              "timeout": 90
+            },
+            {
+              "type": "timer",
+              "stop": true
+            },
+            {
+              "type": "if",
+              "condition": "inspace and station == 85",
+              "then": [
+                {
+                  "type": "radio",
+                  "speaker": "nivelian Genoh Control",
+                  "text": "The strike wing has arrived. Open fire!"
+                },
+                {
+                  "type": "spawn",
+                  "ship": 21,
+                  "count": 1,
+                  "race": "nivelian",
+                  "behaviour": "enemy",
+                  "name": "Genoh Strike Wing"
+                },
+                {
+                  "type": "spawn",
+                  "ship": 43,
+                  "count": 2,
+                  "race": "nivelian",
+                  "behaviour": "enemy",
+                  "name": "Genoh Strike Wing"
+                }
+              ],
+              "else": []
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "type": "pickup",
+      "action": "show",
+      "station": 85,
+      "at": "-24000 3000 78000",
+      "name": "Sensor Buoy 3"
+    },
+    {
+      "type": "on",
+      "trigger": "near",
+      "station": 85,
+      "at": "-24000 3000 78000",
+      "radius": 450,
+      "steps": [
+        {
+          "type": "if",
+          "condition": "alarm == 0 and data < 3",
+          "then": [
+            {
+              "type": "set",
+              "variable": "alarm",
+              "value": "1"
+            },
+            {
+              "type": "sound",
+              "sound": "alarm"
+            },
+            {
+              "type": "radio",
+              "speaker": "nivelian Genoh Control",
+              "text": "Sensor contact near the data relays! All patrols, intercept that ship!"
+            },
+            {
+              "type": "provoke",
+              "race": "nivelian"
+            },
+            {
+              "type": "spawn",
+              "ship": 18,
+              "count": 2,
+              "race": "nivelian",
+              "behaviour": "enemy",
+              "name": "Genoh Security"
+            },
+            {
+              "type": "timer",
+              "seconds": 90,
+              "label": "Reinforcements"
+            },
+            {
+              "type": "waituntil",
+              "condition": "docked or station != 85",
+              "timeout": 90
+            },
+            {
+              "type": "timer",
+              "stop": true
+            },
+            {
+              "type": "if",
+              "condition": "inspace and station == 85",
+              "then": [
+                {
+                  "type": "radio",
+                  "speaker": "nivelian Genoh Control",
+                  "text": "The strike wing has arrived. Open fire!"
+                },
+                {
+                  "type": "spawn",
+                  "ship": 21,
+                  "count": 1,
+                  "race": "nivelian",
+                  "behaviour": "enemy",
+                  "name": "Genoh Strike Wing"
+                },
+                {
+                  "type": "spawn",
+                  "ship": 43,
+                  "count": 2,
+                  "race": "nivelian",
+                  "behaviour": "enemy",
+                  "name": "Genoh Strike Wing"
+                }
+              ],
+              "else": []
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "type": "pickup",
+      "action": "show",
+      "station": 85,
+      "at": "40000 8000 50000",
+      "name": "Data Relay 1"
+    },
+    {
+      "type": "on",
+      "trigger": "near",
+      "station": 85,
+      "at": "40000 8000 50000",
+      "radius": 150,
+      "steps": [
+        {
+          "type": "if",
+          "condition": "c1 == 0",
+          "then": [
+            {
+              "type": "set",
+              "variable": "c1",
+              "value": "1"
+            },
+            {
+              "type": "set",
+              "variable": "data",
+              "value": "data + 1"
+            },
+            {
+              "type": "pickup",
+              "action": "remove",
+              "name": "Data Relay 1"
+            },
+            {
+              "type": "sound",
+              "sound": "success"
+            },
+            {
+              "type": "title",
+              "title": "Data relay copied",
+              "subtitle": "{data} of 3",
+              "seconds": 3
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "type": "pickup",
+      "action": "show",
+      "station": 85,
+      "at": "-45000 -6000 60000",
+      "name": "Data Relay 2"
+    },
+    {
+      "type": "on",
+      "trigger": "near",
+      "station": 85,
+      "at": "-45000 -6000 60000",
+      "radius": 150,
+      "steps": [
+        {
+          "type": "if",
+          "condition": "c2 == 0",
+          "then": [
+            {
+              "type": "set",
+              "variable": "c2",
+              "value": "1"
+            },
+            {
+              "type": "set",
+              "variable": "data",
+              "value": "data + 1"
+            },
+            {
+              "type": "pickup",
+              "action": "remove",
+              "name": "Data Relay 2"
+            },
+            {
+              "type": "sound",
+              "sound": "success"
+            },
+            {
+              "type": "title",
+              "title": "Data relay copied",
+              "subtitle": "{data} of 3",
+              "seconds": 3
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "type": "pickup",
+      "action": "show",
+      "station": 85,
+      "at": "0 14000 95000",
+      "name": "Data Relay 3"
+    },
+    {
+      "type": "on",
+      "trigger": "near",
+      "station": 85,
+      "at": "0 14000 95000",
+      "radius": 150,
+      "steps": [
+        {
+          "type": "if",
+          "condition": "c3 == 0",
+          "then": [
+            {
+              "type": "set",
+              "variable": "c3",
+              "value": "1"
+            },
+            {
+              "type": "set",
+              "variable": "data",
+              "value": "data + 1"
+            },
+            {
+              "type": "pickup",
+              "action": "remove",
+              "name": "Data Relay 3"
+            },
+            {
+              "type": "sound",
+              "sound": "success"
+            },
+            {
+              "type": "title",
+              "title": "Data relay copied",
+              "subtitle": "{data} of 3",
+              "seconds": 3
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "type": "goto",
+      "station": 85,
+      "dock": false,
+      "objective": "Fly to Genoh in the Nesla system"
+    },
+    {
+      "type": "waituntil",
+      "condition": "inspace and station == 85"
+    },
+    {
+      "type": "spawn",
+      "ship": 4,
+      "count": 2,
+      "race": "nivelian",
+      "behaviour": "neutral",
+      "name": "Genoh Patrol",
+      "at": "30000 20000 40000"
+    },
+    {
+      "type": "shiproute",
+      "ship": "Genoh Patrol",
+      "route": "station 45000 16000 45000 / station 0 24000 95000 / station -45000 6000 60000",
+      "loop": true
+    },
+    {
+      "type": "radio",
+      "speaker": "Khador as Engineer Ilnor",
+      "text": "You should see the three relays on your HUD now. Watch out for the buoys."
+    },
+    {
+      "type": "objective",
+      "text": "Copy the three data relays; stay 500 m from the sensor buoys",
+      "station": 85
+    },
+    {
+      "type": "waituntil",
+      "condition": "data >= 3"
+    },
+    {
+      "type": "pickup",
+      "action": "clear"
+    },
+    {
+      "type": "checkpoint",
+      "name": "data_copied"
+    },
+    {
+      "type": "questorbit",
+      "station": 85,
+      "on": false
+    },
+    {
+      "type": "standing",
+      "race": "nivelian",
+      "amount": -10
+    },
+    {
+      "type": "if",
+      "condition": "alarm == 0",
+      "then": [
+        {
+          "type": "radio",
+          "speaker": "Khador as Engineer Ilnor",
+          "text": "That was the last one, and they have not noticed you. Excellent work. Please bring the data to Sanctuary."
+        }
+      ],
+      "else": [
+        {
+          "type": "radio",
+          "speaker": "Khador as Engineer Ilnor",
+          "text": "That was the last one. Get out of there, Mr. Maxwell! Bring the data to Sanctuary."
+        }
+      ]
+    },
+    {
+      "type": "goto",
+      "station": "vol_noor_fighters:sanctuary",
+      "dock": true,
+      "objective": "Escape to Eanya and bring the data to Sanctuary"
+    },
+    {
+      "type": "standing",
+      "race": "vol_noor_fighters:grey",
+      "amount": 15
+    },
+    {
+      "type": "if",
+      "condition": "alarm == 0",
+      "then": [
+        {
+          "type": "reward",
+          "credits": 40000,
+          "title": "No alarm raised"
+        }
+      ],
+      "else": []
+    },
+    {
+      "type": "title",
+      "title": "Genoh Research Recovered",
+      "subtitle": "Thalor unlocked for purchase",
+      "seconds": 5
+    },
+    {
+      "type": "dialog",
+      "pages": [
+        {
+          "speaker": "Khador as Engineer Ilnor",
+          "text": "Thank you, Mr. Maxwell. This is years of research. They have found a way to install modern equipment in our old ships."
+        },
+        {
+          "speaker": "player",
+          "text": "Wasn't that the problem with the Vol Noor? Too few module slots?"
+        },
+        {
+          "speaker": "Khador as Engineer Ilnor",
+          "text": "Correct. We never solved it ourselves. With this data I can finally complete the Thalor. It has more room for equipment than our other fighters. You can buy one here."
+        },
+        {
+          "speaker": "player",
+          "text": "Not bad. Anything else?"
+        },
+        {
+          "speaker": "Khador as Engineer Ilnor",
+          "text": "Not at the moment. But the Envoy needs supplies for the station. He would be grateful for your help."
+        }
+      ]
+    },
+    {
+      "type": "complete"
+    }
+  ]
+}

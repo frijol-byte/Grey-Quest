@@ -1,0 +1,35 @@
+[
+  {
+    "id": "oren",
+    "name": "Oren",
+    "race": "grey",
+    "security": 2,
+    "visible": true,
+    "position": [
+      9,
+      21,
+      86
+    ],
+    "sky": 8,
+    "gates": [
+      4
+    ],
+    "gateStation": "vol_noor_fighters:sanctuary",
+    "traffic": "mod",
+    "locals": [
+      "vol_noor_fighters:grey"
+    ],
+    "raiders": [
+      "nivelian",
+      "pirates"
+    ],
+    "jumpgate": {
+      "model": "models/grey_jumpgate.glb",
+      "size": 16000,
+      "yaw": 0,
+      "radius": 7500,
+      "centre": false
+    },
+    "available": "quest(grey_act1) >= 2"
+  }
+]

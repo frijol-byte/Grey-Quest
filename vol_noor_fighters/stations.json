@@ -1,0 +1,20 @@
+[
+  {
+    "id": "sanctuary",
+    "system": "vol_noor_fighters:oren",
+    "name": "Sanctuary",
+    "subtitle": "Grey Confederation Outpost",
+    "description": "A quiet orbital refuge established by the Grey delegation with Midorian backing. Its hangars house ancient Vol Noor saucer-hull craft.",
+    "techLevel": 8,
+    "planet": 11,
+    "looksLike": 20,
+    "interior": "midorian",
+    "orbit": {
+      "jumpgatePosition": [
+        94990,
+        0,
+        71586
+      ]
+    }
+  }
+]

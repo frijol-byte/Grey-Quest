@@ -1,0 +1,850 @@
+{
+  "format": "gof2mission",
+  "kind": "mission",
+  "title": "Siege of Sanctuary",
+  "client": "Khador as Envoy Vaelor",
+  "offer": "Multiple jump signatures are converging on Oren. They are Nivelian strike wings, backed by hired mercenaries. Help our defense squadron break the siege of Sanctuary and the Mido Confederation will ratify our alliance, granting you the right to fly our flagship Vol Noor Korr.",
+  "stations": [
+    "vol_noor_fighters:sanctuary"
+  ],
+  "chance": 100,
+  "startsWhen": "quest(grey_core) == 2",
+  "once": true,
+  "reward": 250000,
+  "steps": [
+    {
+      "type": "system",
+      "system": "vol_noor_fighters:oren",
+      "action": "show",
+      "pos": [
+        0.0,
+        110.0
+      ]
+    },
+    {
+      "type": "dialog",
+      "pages": [
+        {
+          "speaker": "Khador as Envoy Vaelor",
+          "text": "This is the strike we feared. The Nivelians know that we took their power core. Nivelian commanders hired syndicate mercenaries to give themselves deniability while wiping Sanctuary off the map."
+        },
+        {
+          "speaker": "Khador as Envoy Vaelor",
+          "text": "Every pilot we have is already outside, and the Midorians have sent some ships as well. There will be no reinforcements. Launch immediately and hold them back until every wave is broken."
+        },
+        {
+          "speaker": "player",
+          "text": "Launching now. Nobody's taking this station today."
+        }
+      ],
+      "pos": [
+        0.0,
+        260.0
+      ]
+    },
+    {
+      "type": "questorbit",
+      "station": "vol_noor_fighters:sanctuary",
+      "on": true,
+      "pos": [
+        0.0,
+        390.0
+      ]
+    },
+    {
+      "type": "goto",
+      "station": "vol_noor_fighters:sanctuary",
+      "dock": false,
+      "objective": "Launch to defend Sanctuary",
+      "pos": [
+        0.0,
+        540.0
+      ]
+    },
+    {
+      "type": "spawn",
+      "ship": "vol_noor_fighters:vol_noor_solin",
+      "count": 4,
+      "race": "vol_noor_fighters:grey",
+      "behaviour": "friendly",
+      "name": "Sanctuary Patrol",
+      "at": "-9000 2000 34000",
+      "pos": [
+        0.0,
+        670.0
+      ]
+    },
+    {
+      "type": "spawn",
+      "ship": "vol_noor_fighters:vol_noor_vael",
+      "count": 3,
+      "race": "vol_noor_fighters:grey",
+      "behaviour": "friendly",
+      "name": "Grey Vanguard",
+      "at": "9000 2000 36000",
+      "pos": [
+        0.0,
+        820.0
+      ]
+    },
+    {
+      "type": "spawn",
+      "ship": "vol_noor_fighters:vol_noor_korr",
+      "count": 2,
+      "race": "vol_noor_fighters:grey",
+      "behaviour": "friendly",
+      "name": "Grey Guard",
+      "at": "0 6000 30000",
+      "pos": [
+        0.0,
+        970.0
+      ]
+    },
+    {
+      "type": "spawn",
+      "ship": 20,
+      "count": 3,
+      "race": "vol_noor_fighters:grey",
+      "behaviour": "friendly",
+      "name": "Midorian Volunteers",
+      "at": "-18000 -2000 28000",
+      "pos": [
+        0.0,
+        1120.0
+      ]
+    },
+    {
+      "type": "spawn",
+      "ship": 19,
+      "count": 2,
+      "race": "vol_noor_fighters:grey",
+      "behaviour": "friendly",
+      "name": "Midorian Guard",
+      "at": "18000 -2000 28000",
+      "pos": [
+        0.0,
+        1270.0
+      ]
+    },
+    {
+      "type": "radio",
+      "speaker": "Khador as Envoy Vaelor",
+      "text": "Wave one incoming! Nivelian vanguard Daces and Kinzers are exiting jump near the station!",
+      "pos": [
+        0.0,
+        1420.0
+      ]
+    },
+    {
+      "type": "set",
+      "variable": "wave1",
+      "value": "0",
+      "pos": [
+        0.0,
+        1550.0
+      ]
+    },
+    {
+      "type": "while",
+      "condition": "wave1 == 0",
+      "steps": [
+        {
+          "type": "goto",
+          "station": "vol_noor_fighters:sanctuary",
+          "dock": false,
+          "objective": "Repel the Nivelian vanguard (Wave 1/3)",
+          "pos": [
+            300.0,
+            1700.0
+          ]
+        },
+        {
+          "type": "waituntil",
+          "condition": "inspace and inorbit(vol_noor_fighters:sanctuary) > 0",
+          "pos": [
+            300.0,
+            1850.0
+          ]
+        },
+        {
+          "type": "spawn",
+          "ship": 4,
+          "count": 6,
+          "race": "nivelian",
+          "behaviour": "enemy",
+          "name": "Nivelian Vanguard",
+          "at": "-17000 10000 139000",
+          "pos": [
+            300.0,
+            2000.0
+          ]
+        },
+        {
+          "type": "spawn",
+          "ship": 16,
+          "count": 4,
+          "race": "nivelian",
+          "behaviour": "enemy",
+          "name": "Nivelian Vanguard",
+          "at": "-17000 10000 139000",
+          "pos": [
+            300.0,
+            2150.0
+          ]
+        },
+        {
+          "type": "wait",
+          "seconds": 2,
+          "pos": [
+            300.0,
+            2300.0
+          ]
+        },
+        {
+          "type": "objective",
+          "text": "Repel the Nivelian vanguard (Wave 1/3)",
+          "station": "vol_noor_fighters:sanctuary",
+          "pos": [
+            300.0,
+            2450.0
+          ]
+        },
+        {
+          "type": "waituntil",
+          "condition": "alive(Nivelian Vanguard) == 0 or docked or inorbit(vol_noor_fighters:sanctuary) == 0",
+          "pos": [
+            300.0,
+            2600.0
+          ]
+        },
+        {
+          "type": "wait",
+          "seconds": 1,
+          "pos": [
+            300.0,
+            2750.0
+          ]
+        },
+        {
+          "type": "if",
+          "condition": "inspace and inorbit(vol_noor_fighters:sanctuary) > 0",
+          "then": [
+            {
+              "type": "set",
+              "variable": "wave1",
+              "value": "1",
+              "pos": [
+                600.0,
+                2900.0
+              ]
+            }
+          ],
+          "else": [],
+          "pos": [
+            300.0,
+            2900.0
+          ]
+        }
+      ],
+      "pos": [
+        0.0,
+        1700.0
+      ]
+    },
+    {
+      "type": "radio",
+      "speaker": "pirate",
+      "text": "Republic credits spend just as well as anyone's. Move in, boys! Leave nothing standing!",
+      "pos": [
+        0.0,
+        1850.0
+      ]
+    },
+    {
+      "type": "set",
+      "variable": "wave2",
+      "value": "0",
+      "pos": [
+        0.0,
+        1980.0
+      ]
+    },
+    {
+      "type": "while",
+      "condition": "wave2 == 0",
+      "steps": [
+        {
+          "type": "goto",
+          "station": "vol_noor_fighters:sanctuary",
+          "dock": false,
+          "objective": "Destroy the hired mercenary wing (Wave 2/3)",
+          "pos": [
+            300.0,
+            2130.0
+          ]
+        },
+        {
+          "type": "waituntil",
+          "condition": "inspace and inorbit(vol_noor_fighters:sanctuary) > 0",
+          "pos": [
+            300.0,
+            2280.0
+          ]
+        },
+        {
+          "type": "spawn",
+          "ship": 24,
+          "count": 4,
+          "race": "pirate",
+          "behaviour": "enemy",
+          "name": "Mercenary Wing",
+          "at": "-17000 10000 139000",
+          "pos": [
+            300.0,
+            2430.0
+          ]
+        },
+        {
+          "type": "spawn",
+          "ship": 25,
+          "count": 4,
+          "race": "pirate",
+          "behaviour": "enemy",
+          "name": "Mercenary Wing",
+          "at": "-17000 10000 139000",
+          "pos": [
+            300.0,
+            2580.0
+          ]
+        },
+        {
+          "type": "spawn",
+          "ship": 29,
+          "count": 2,
+          "race": "pirate",
+          "behaviour": "enemy",
+          "name": "Mercenary Wing",
+          "at": "-17000 10000 139000",
+          "pos": [
+            300.0,
+            2730.0
+          ]
+        },
+        {
+          "type": "wait",
+          "seconds": 2,
+          "pos": [
+            300.0,
+            2880.0
+          ]
+        },
+        {
+          "type": "objective",
+          "text": "Destroy the hired mercenary wing (Wave 2/3)",
+          "station": "vol_noor_fighters:sanctuary",
+          "pos": [
+            300.0,
+            3030.0
+          ]
+        },
+        {
+          "type": "waituntil",
+          "condition": "alive(Mercenary Wing) == 0 or docked or inorbit(vol_noor_fighters:sanctuary) == 0",
+          "pos": [
+            300.0,
+            3180.0
+          ]
+        },
+        {
+          "type": "wait",
+          "seconds": 1,
+          "pos": [
+            300.0,
+            3330.0
+          ]
+        },
+        {
+          "type": "if",
+          "condition": "inspace and inorbit(vol_noor_fighters:sanctuary) > 0",
+          "then": [
+            {
+              "type": "set",
+              "variable": "wave2",
+              "value": "1",
+              "pos": [
+                600.0,
+                3480.0
+              ]
+            }
+          ],
+          "else": [],
+          "pos": [
+            300.0,
+            3480.0
+          ]
+        }
+      ],
+      "pos": [
+        0.0,
+        2130.0
+      ]
+    },
+    {
+      "type": "checkpoint",
+      "name": "mercenaries_beaten",
+      "pos": [
+        0.0,
+        2280.0
+      ]
+    },
+    {
+      "type": "set",
+      "variable": "boss",
+      "value": "0",
+      "pos": [
+        0.0,
+        2430.0
+      ]
+    },
+    {
+      "type": "radio",
+      "speaker": "Khador as Envoy Vaelor",
+      "text": "Wait, more ships are jumping in! It's a Nivelian battleship, with an elite wing of Aegirs and Wraiths!",
+      "pos": [
+        0.0,
+        2580.0
+      ]
+    },
+    {
+      "type": "while",
+      "condition": "boss == 0",
+      "steps": [
+        {
+          "type": "goto",
+          "station": "vol_noor_fighters:sanctuary",
+          "dock": false,
+          "objective": "Stop the Nivelian battleship at Sanctuary",
+          "pos": [
+            300.0,
+            2730.0
+          ]
+        },
+        {
+          "type": "waituntil",
+          "condition": "inspace and inorbit(vol_noor_fighters:sanctuary) > 0",
+          "pos": [
+            300.0,
+            2880.0
+          ]
+        },
+        {
+          "type": "spawntype",
+          "npc": "vol_noor_fighters:nivelian_battleship",
+          "name": "Nivelian Battleship",
+          "at": "-17000 10000 139000",
+          "pos": [
+            300.0,
+            3030.0
+          ]
+        },
+        {
+          "type": "shipgoto",
+          "ship": "Nivelian Battleship",
+          "to": "station 0 10000 0",
+          "speed": 0.6,
+          "radius": 95000,
+          "then": "hold",
+          "pos": [
+            300.0,
+            3180.0
+          ]
+        },
+        {
+          "type": "spawn",
+          "ship": 21,
+          "count": 2,
+          "race": "nivelian",
+          "behaviour": "enemy",
+          "name": "Nivelian Command",
+          "at": "-17000 24000 138000",
+          "pos": [
+            300.0,
+            3330.0
+          ]
+        },
+        {
+          "type": "spawn",
+          "ship": 43,
+          "count": 2,
+          "race": "nivelian",
+          "behaviour": "enemy",
+          "name": "Nivelian Command",
+          "at": "-17000 24000 138000",
+          "pos": [
+            300.0,
+            3480.0
+          ]
+        },
+        {
+          "type": "waituntil",
+          "condition": "alive(Nivelian Battleship) > 0 or docked or inorbit(vol_noor_fighters:sanctuary) == 0",
+          "timeout": 20,
+          "pos": [
+            300.0,
+            3630.0
+          ]
+        },
+        {
+          "type": "radio",
+          "speaker": "Khador as Envoy Vaelor",
+          "text": "Our weapons cannot get through its shields. Destroy the two generators on top of its hull first, Mr. Maxwell. Then aim for the blue core of the main cannon. It powers the whole ship.",
+          "pos": [
+            300.0,
+            3780.0
+          ]
+        },
+        {
+          "type": "objective",
+          "text": "Destroy the shield generators, then the cannon core and the battleship",
+          "station": "vol_noor_fighters:sanctuary",
+          "pos": [
+            300.0,
+            3930.0
+          ]
+        },
+        {
+          "type": "set",
+          "variable": "side",
+          "value": "0",
+          "pos": [
+            300.0,
+            4080.0
+          ]
+        },
+        {
+          "type": "set",
+          "variable": "called",
+          "value": "0",
+          "pos": [
+            300.0,
+            4230.0
+          ]
+        },
+        {
+          "type": "while",
+          "condition": "alive(Nivelian Battleship) > 0 and inspace and inorbit(vol_noor_fighters:sanctuary) > 0",
+          "steps": [
+            {
+              "type": "waituntil",
+              "condition": "alive(Nivelian Battleship) == 0 or docked or inorbit(vol_noor_fighters:sanctuary) == 0",
+              "timeout": 35,
+              "pos": [
+                600.0,
+                4380.0
+              ]
+            },
+            {
+              "type": "if",
+              "condition": "enemies < 8 and alive(Nivelian Battleship) > 0 and inspace and inorbit(vol_noor_fighters:sanctuary) > 0",
+              "then": [
+                {
+                  "type": "if",
+                  "condition": "called == 0",
+                  "then": [
+                    {
+                      "type": "set",
+                      "variable": "called",
+                      "value": "1",
+                      "pos": [
+                        1200.0,
+                        4530.0
+                      ]
+                    },
+                    {
+                      "type": "radio",
+                      "speaker": "Khador as Envoy Vaelor",
+                      "text": "More ships are arriving! They will keep coming as long as that battleship is here.",
+                      "pos": [
+                        1200.0,
+                        4680.0
+                      ]
+                    }
+                  ],
+                  "else": [],
+                  "pos": [
+                    900.0,
+                    4530.0
+                  ]
+                },
+                {
+                  "type": "if",
+                  "condition": "side == 0",
+                  "then": [
+                    {
+                      "type": "spawn",
+                      "ship": 24,
+                      "count": 2,
+                      "race": "nivelian",
+                      "behaviour": "enemy",
+                      "name": "Mercenary Wing",
+                      "at": "-52000 8000 130000",
+                      "pos": [
+                        1200.0,
+                        4830.0
+                      ]
+                    },
+                    {
+                      "type": "spawn",
+                      "ship": 25,
+                      "count": 1,
+                      "race": "nivelian",
+                      "behaviour": "enemy",
+                      "name": "Mercenary Wing",
+                      "at": "-52000 8000 130000",
+                      "pos": [
+                        1200.0,
+                        4980.0
+                      ]
+                    },
+                    {
+                      "type": "spawn",
+                      "ship": 29,
+                      "count": 1,
+                      "race": "nivelian",
+                      "behaviour": "enemy",
+                      "name": "Mercenary Wing",
+                      "at": "-52000 8000 130000",
+                      "pos": [
+                        1200.0,
+                        5130.0
+                      ]
+                    }
+                  ],
+                  "else": [
+                    {
+                      "type": "spawn",
+                      "ship": 16,
+                      "count": 2,
+                      "race": "nivelian",
+                      "behaviour": "enemy",
+                      "name": "Nivelian Wing",
+                      "at": "-17000 24000 138000",
+                      "pos": [
+                        1200.0,
+                        5260.0
+                      ]
+                    },
+                    {
+                      "type": "spawn",
+                      "ship": 21,
+                      "count": 1,
+                      "race": "nivelian",
+                      "behaviour": "enemy",
+                      "name": "Nivelian Wing",
+                      "at": "-17000 24000 138000",
+                      "pos": [
+                        1200.0,
+                        5410.0
+                      ]
+                    },
+                    {
+                      "type": "spawn",
+                      "ship": 43,
+                      "count": 1,
+                      "race": "nivelian",
+                      "behaviour": "enemy",
+                      "name": "Nivelian Wing",
+                      "at": "-17000 24000 138000",
+                      "pos": [
+                        1200.0,
+                        5560.0
+                      ]
+                    }
+                  ],
+                  "pos": [
+                    900.0,
+                    4830.0
+                  ]
+                },
+                {
+                  "type": "set",
+                  "variable": "side",
+                  "value": "1 - side",
+                  "pos": [
+                    900.0,
+                    5690.0
+                  ]
+                }
+              ],
+              "else": [],
+              "pos": [
+                600.0,
+                4530.0
+              ]
+            }
+          ],
+          "pos": [
+            300.0,
+            4380.0
+          ]
+        },
+        {
+          "type": "wait",
+          "seconds": 1,
+          "pos": [
+            300.0,
+            5880.0
+          ]
+        },
+        {
+          "type": "if",
+          "condition": "inspace and inorbit(vol_noor_fighters:sanctuary) > 0",
+          "then": [
+            {
+              "type": "set",
+              "variable": "boss",
+              "value": "1",
+              "pos": [
+                600.0,
+                6030.0
+              ]
+            }
+          ],
+          "else": [],
+          "pos": [
+            300.0,
+            6030.0
+          ]
+        }
+      ],
+      "pos": [
+        0.0,
+        2730.0
+      ]
+    },
+    {
+      "type": "radio",
+      "speaker": "Khador as Envoy Vaelor",
+      "text": "The battleship is destroyed! Well done, Mr. Maxwell!",
+      "pos": [
+        0.0,
+        5100.0
+      ]
+    },
+    {
+      "type": "objective",
+      "text": "Destroy the remaining Nivelian ships",
+      "station": "vol_noor_fighters:sanctuary",
+      "pos": [
+        0.0,
+        5250.0
+      ]
+    },
+    {
+      "type": "waituntil",
+      "condition": "enemies == 0 or docked",
+      "pos": [
+        0.0,
+        5400.0
+      ]
+    },
+    {
+      "type": "standing",
+      "race": "nivelian",
+      "amount": -25,
+      "pos": [
+        0.0,
+        5550.0
+      ]
+    },
+    {
+      "type": "standing",
+      "race": "vol_noor_fighters:grey",
+      "amount": 35,
+      "pos": [
+        0.0,
+        5720.0
+      ]
+    },
+    {
+      "type": "standing",
+      "race": "midorian",
+      "amount": 20,
+      "pos": [
+        0.0,
+        5890.0
+      ]
+    },
+    {
+      "type": "checkpoint",
+      "name": "siege_won",
+      "pos": [
+        0.0,
+        6060.0
+      ]
+    },
+    {
+      "type": "questorbit",
+      "station": "vol_noor_fighters:sanctuary",
+      "on": false,
+      "pos": [
+        0.0,
+        6190.0
+      ]
+    },
+    {
+      "type": "goto",
+      "station": "vol_noor_fighters:sanctuary",
+      "dock": true,
+      "objective": "Dock at Sanctuary to meet Envoy Vaelor",
+      "pos": [
+        0.0,
+        6340.0
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Siege Broken",
+      "subtitle": "Vol Noor Korr unlocked for purchase",
+      "seconds": 5,
+      "pos": [
+        0.0,
+        6466.0
+      ]
+    },
+    {
+      "type": "dialog",
+      "pages": [
+        {
+          "speaker": "Khador as Envoy Vaelor",
+          "text": "The Nivelian battleship is gone, and the Midorian Council has seen their betrayal firsthand. Our membership in the Confederation is ratified."
+        },
+        {
+          "speaker": "Khador as Envoy Vaelor",
+          "text": "Sanctuary stands because of you, Keith T. Maxwell. You may now buy our heavy flagship, the Vol Noor Korr."
+        },
+        {
+          "speaker": "player",
+          "text": "Glad to have the Grey watching our backs. Those saucers pack quite a punch."
+        }
+      ],
+      "pos": [
+        0.0,
+        6636.0
+      ]
+    },
+    {
+      "type": "complete",
+      "pos": [
+        0.0,
+        6784.0
+      ]
+    }
+  ],
+  "startPos": [
+    0.0,
+    0.0
+  ],
+  "values": [],
+  "variables": []
+}

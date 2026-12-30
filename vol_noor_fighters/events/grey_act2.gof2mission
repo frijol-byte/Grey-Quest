@@ -1,0 +1,98 @@
+{
+  "format": "gof2mission",
+  "kind": "mission",
+  "title": "Foundations of Sanctuary",
+  "client": "Khador as Envoy Vaelor",
+  "offer": "Sanctuary is barely more than a Midorian shell anchored over Oren. Bring us 25t Titanium, 15t Mechanical Supplies, and 10t Energy Cells so we can reinforce its docking ring and defense relays. Do this, and our Vol Noor Vael line fighter will be yours to commission.",
+  "stations": [
+    "vol_noor_fighters:sanctuary"
+  ],
+  "chance": 100,
+  "startsWhen": "quest(grey_genoh) == 2",
+  "once": true,
+  "reward": 110000,
+  "steps": [
+    {
+      "type": "dialog",
+      "pages": [
+        {
+          "speaker": "Khador as Envoy Vaelor",
+          "text": "It is good to have you at Sanctuary. Midorian engineers lent us the frame, but it will not survive a determined strike without proper plating and power relays."
+        },
+        {
+          "speaker": "Khador as Envoy Vaelor",
+          "text": "Deliver 25 tonnes of Titanium, 15 tonnes of Mechanical Supplies, and 10 tonnes of Energy Cells here. We will handle installation."
+        },
+        {
+          "speaker": "player",
+          "text": "Standard haul. I'll have Sanctuary armored up in no time."
+        }
+      ]
+    },
+    {
+      "type": "objective",
+      "text": "Deliver 25t Titanium, 15t Mechanical Supplies, and 10t Energy Cells to Sanctuary",
+      "station": "vol_noor_fighters:sanctuary"
+    },
+    {
+      "type": "cargo",
+      "item": 155,
+      "amount": 25,
+      "station": "vol_noor_fighters:sanctuary",
+      "take": true,
+      "objective": "Bring 25t Titanium to Sanctuary"
+    },
+    {
+      "type": "cargo",
+      "item": 125,
+      "amount": 15,
+      "station": "vol_noor_fighters:sanctuary",
+      "take": true,
+      "objective": "Bring 15t Mechanical Supplies to Sanctuary"
+    },
+    {
+      "type": "cargo",
+      "item": 122,
+      "amount": 10,
+      "station": "vol_noor_fighters:sanctuary",
+      "take": true,
+      "objective": "Bring 10t Energy Cells to Sanctuary"
+    },
+    {
+      "type": "standing",
+      "race": "vol_noor_fighters:grey",
+      "amount": 20
+    },
+    {
+      "type": "standing",
+      "race": "midorian",
+      "amount": 10
+    },
+    {
+      "type": "title",
+      "title": "Sanctuary Reinforced",
+      "subtitle": "Vol Noor Vael unlocked for purchase",
+      "seconds": 5
+    },
+    {
+      "type": "dialog",
+      "pages": [
+        {
+          "speaker": "Khador as Envoy Vaelor",
+          "text": "The hull braces are locked and our reactor relays are green. As promised, the Vol Noor Vael is now cleared for sale to you."
+        },
+        {
+          "speaker": "Khador as Envoy Vaelor",
+          "text": "Do not linger long unarmed, Maxwell. Our sensors caught cloaked Nivelian scout drones slipping back through the Eanya gate minutes ago. They must have followed a ship here from Genoh. They know where Sanctuary is."
+        },
+        {
+          "speaker": "player",
+          "text": "Then it's a good thing we reinforced the walls. Let me know when they show up."
+        }
+      ]
+    },
+    {
+      "type": "complete"
+    }
+  ]
+}

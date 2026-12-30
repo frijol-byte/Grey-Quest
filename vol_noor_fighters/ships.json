@@ -1,0 +1,2943 @@
+[
+  {
+    "id": "vol_noor_solin",
+    "name": "Solin",
+    "description": "An armored precursor interceptor built around dense Grey saucer plating. Dual mandible needle cannons and twin stacked outboard ordnance pods hit hard for its price, though its compact hull leaves room for only five equipment modules.",
+    "race": "grey",
+    "shipClass": "interceptor",
+    "armor": 260,
+    "cargo": 30,
+    "handling": 138,
+    "price": 150000,
+    "priceDefault": 187500,
+    "slots": {
+      "primary": 2,
+      "secondary": 2,
+      "turret": 0,
+      "equipment": 5
+    },
+    "model": "models/vol_noor_solin.glb",
+    "modelLength": 1560,
+    "modelYaw": 0,
+    "hangarHeight": 165,
+    "cockpit": [
+      0,
+      93,
+      -301
+    ],
+    "smoke": [
+      [
+        -206,
+        16,
+        -578
+      ],
+      [
+        206,
+        16,
+        -578
+      ],
+      [
+        0,
+        30,
+        -510
+      ]
+    ],
+    "engineGlowRadius": 30,
+    "engineGlowColor": [
+      0.28,
+      1,
+      0.36
+    ],
+    "mounts": [
+      {
+        "slotType": 0,
+        "position_engine": [
+          -132,
+          1,
+          780
+        ]
+      },
+      {
+        "slotType": 0,
+        "position_engine": [
+          132,
+          1,
+          780
+        ]
+      },
+      {
+        "slotType": 1,
+        "position_engine": [
+          -613,
+          -3,
+          106
+        ]
+      },
+      {
+        "slotType": 1,
+        "position_engine": [
+          613,
+          -3,
+          106
+        ]
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          -224,
+          3,
+          -782
+        ],
+        "turretAngles": [
+          0.85,
+          0.85,
+          0.85
+        ],
+        "glowSize": [
+          46.0,
+          46.0,
+          124.0
+        ]
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          224,
+          3,
+          -782
+        ],
+        "turretAngles": [
+          0.85,
+          0.85,
+          0.85
+        ],
+        "glowSize": [
+          46.0,
+          46.0,
+          124.0
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "material": "hull_primary",
+        "diffuse": "textures/hull_standard_primary.png",
+        "normal": "textures/hull_normal.png",
+        "normalScale": 0.95,
+        "metallicSmoothness": "textures/hull_metallic.png",
+        "smoothness": 0.72,
+        "emission": "textures/hull_emission.png",
+        "emissionColor": [
+          0.16,
+          0.9,
+          0.28
+        ],
+        "emissionIntensity": 0.55,
+        "color": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "material": "hull_accent",
+        "diffuse": "textures/hull_standard_accent.png",
+        "normal": "textures/hull_normal.png",
+        "normalScale": 0.9,
+        "metallicSmoothness": "textures/hull_metallic.png",
+        "smoothness": 0.68,
+        "emission": "textures/hull_emission.png",
+        "emissionColor": [
+          0.16,
+          0.9,
+          0.28
+        ],
+        "emissionIntensity": 0.45,
+        "color": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "material": "hull_dark",
+        "diffuse": "textures/hull_dark_mech.png",
+        "normal": "textures/hull_normal.png",
+        "normalScale": 0.8,
+        "metallic": 0.3,
+        "smoothness": 0.28,
+        "color": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "material": "hull_bronze",
+        "diffuse": "textures/hull_bronze.png",
+        "normal": "textures/hull_normal.png",
+        "normalScale": 0.8,
+        "metallic": 0.42,
+        "smoothness": 0.46,
+        "color": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "material": "canopy",
+        "diffuse": "textures/canopy_green.png",
+        "emission": "textures/canopy_emit.png",
+        "emissionColor": [
+          0.18,
+          0.92,
+          0.28
+        ],
+        "emissionIntensity": 0.55,
+        "metallic": 0.18,
+        "smoothness": 0.68,
+        "color": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "material": "engine_core",
+        "color": [
+          0.18,
+          0.92,
+          0.3
+        ],
+        "metallic": 0,
+        "smoothness": 0.45,
+        "emissionColor": [
+          0.18,
+          0.95,
+          0.3
+        ],
+        "emissionIntensity": 0.9,
+        "engine": true,
+        "engineIdle": 0.65
+      },
+      {
+        "material": "nav_lights",
+        "color": [
+          0.16,
+          0.9,
+          0.28
+        ],
+        "metallic": 0,
+        "smoothness": 0.4,
+        "emissionColor": [
+          0.16,
+          0.92,
+          0.28
+        ],
+        "emissionIntensity": 0.65
+      }
+    ],
+    "skins": [
+      {
+        "id": "ancient_relic",
+        "name": {
+          "en": "Ancient Relic"
+        },
+        "materials": [
+          {
+            "material": "hull_primary",
+            "diffuse": "textures/hull_relic_primary.png",
+            "normal": "textures/hull_normal.png",
+            "metallicSmoothness": "textures/hull_metallic.png",
+            "emission": "textures/hull_emission.png",
+            "emissionColor": [
+              1,
+              0.74,
+              0.3
+            ],
+            "emissionIntensity": 1.4,
+            "color": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "material": "hull_accent",
+            "diffuse": "textures/hull_relic_accent.png",
+            "normal": "textures/hull_normal.png",
+            "metallicSmoothness": "textures/hull_metallic.png",
+            "emission": "textures/hull_emission.png",
+            "emissionColor": [
+              1,
+              0.74,
+              0.3
+            ],
+            "emissionIntensity": 1.15,
+            "color": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "material": "hull_dark",
+            "diffuse": "textures/hull_dark_mech.png",
+            "normal": "textures/hull_normal.png",
+            "color": [
+              0.95,
+              0.88,
+              0.78
+            ]
+          },
+          {
+            "material": "hull_bronze",
+            "diffuse": "textures/hull_bronze.png",
+            "normal": "textures/hull_normal.png",
+            "color": [
+              0.96,
+              0.88,
+              0.72
+            ]
+          },
+          {
+            "material": "canopy",
+            "diffuse": "textures/canopy_emit.png",
+            "emission": "textures/canopy_emit.png",
+            "color": [
+              0.85,
+              0.6,
+              0.2
+            ],
+            "emissionColor": [
+              1,
+              0.72,
+              0.28
+            ],
+            "emissionIntensity": 1.4
+          },
+          {
+            "material": "engine_core",
+            "color": [
+              1,
+              0.76,
+              0.3
+            ],
+            "emissionColor": [
+              1,
+              0.76,
+              0.3
+            ],
+            "emissionIntensity": 2.8
+          },
+          {
+            "material": "nav_lights",
+            "color": [
+              1,
+              0.8,
+              0.36
+            ],
+            "emissionColor": [
+              1,
+              0.8,
+              0.36
+            ],
+            "emissionIntensity": 2.2
+          }
+        ]
+      },
+      {
+        "id": "void_touched",
+        "name": {
+          "en": "Void-Touched"
+        },
+        "materials": [
+          {
+            "material": "hull_primary",
+            "diffuse": "textures/hull_void_primary.png",
+            "normal": "textures/hull_normal.png",
+            "metallicSmoothness": "textures/hull_metallic.png",
+            "emission": "textures/hull_emission.png",
+            "emissionColor": [
+              0.7,
+              0.38,
+              1
+            ],
+            "emissionIntensity": 1.6,
+            "color": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "material": "hull_accent",
+            "diffuse": "textures/hull_void_accent.png",
+            "normal": "textures/hull_normal.png",
+            "metallicSmoothness": "textures/hull_metallic.png",
+            "emission": "textures/hull_emission.png",
+            "emissionColor": [
+              0.7,
+              0.38,
+              1
+            ],
+            "emissionIntensity": 1.3,
+            "color": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "material": "hull_dark",
+            "diffuse": "textures/hull_dark_mech.png",
+            "normal": "textures/hull_normal.png",
+            "color": [
+              0.65,
+              0.62,
+              0.78
+            ]
+          },
+          {
+            "material": "hull_bronze",
+            "diffuse": "textures/hull_bronze.png",
+            "normal": "textures/hull_normal.png",
+            "color": [
+              0.46,
+              0.44,
+              0.56
+            ]
+          },
+          {
+            "material": "canopy",
+            "diffuse": "textures/canopy_emit.png",
+            "emission": "textures/canopy_emit.png",
+            "color": [
+              0.58,
+              0.24,
+              0.88
+            ],
+            "emissionColor": [
+              0.74,
+              0.36,
+              1
+            ],
+            "emissionIntensity": 1.55
+          },
+          {
+            "material": "engine_core",
+            "color": [
+              0.72,
+              0.38,
+              1
+            ],
+            "emissionColor": [
+              0.72,
+              0.38,
+              1
+            ],
+            "emissionIntensity": 2.8
+          },
+          {
+            "material": "nav_lights",
+            "color": [
+              0.76,
+              0.44,
+              1
+            ],
+            "emissionColor": [
+              0.76,
+              0.44,
+              1
+            ],
+            "emissionIntensity": 2.4
+          }
+        ]
+      }
+    ],
+    "weaponColors": true,
+    "available": "quest(grey_act1) >= 2",
+    "dealer": {
+      "chance": 100,
+      "systemRace": -1,
+      "minTechLevel": 8
+    },
+    "kaamoDealer": false,
+    "traffic": {
+      "weight": 0.5
+    },
+    "icon": "icons/vol_noor_solin.png"
+  },
+  {
+    "id": "vol_noor_vael",
+    "name": "Vael",
+    "description": "A heavy-hulled line fighter descended directly from the Vol Noor. Sacrifices agility and modular rack space for dense armor plating, triple primary cannons, and three secondary ordnance mounts.",
+    "race": "grey",
+    "shipClass": "light_fighter",
+    "armor": 330,
+    "cargo": 55,
+    "handling": 104,
+    "price": 480000,
+    "priceDefault": 720000,
+    "slots": {
+      "primary": 3,
+      "secondary": 3,
+      "turret": 0,
+      "equipment": 7
+    },
+    "model": "models/vol_noor_vael.glb",
+    "modelLength": 1680,
+    "modelYaw": 0,
+    "hangarHeight": 170,
+    "cockpit": [
+      0,
+      114,
+      -309
+    ],
+    "smoke": [
+      [
+        -278,
+        22,
+        -585
+      ],
+      [
+        278,
+        22,
+        -585
+      ],
+      [
+        -803,
+        19,
+        -261
+      ],
+      [
+        803,
+        19,
+        -261
+      ]
+    ],
+    "engineGlowRadius": 34,
+    "engineGlowColor": [
+      0.28,
+      1,
+      0.36
+    ],
+    "mounts": [
+      {
+        "slotType": 0,
+        "position_engine": [
+          -130,
+          0,
+          840
+        ]
+      },
+      {
+        "slotType": 0,
+        "position_engine": [
+          130,
+          0,
+          840
+        ]
+      },
+      {
+        "slotType": 0,
+        "position_engine": [
+          0,
+          -12,
+          665
+        ]
+      },
+      {
+        "slotType": 1,
+        "position_engine": [
+          -803,
+          -3,
+          241
+        ]
+      },
+      {
+        "slotType": 1,
+        "position_engine": [
+          803,
+          -3,
+          241
+        ]
+      },
+      {
+        "slotType": 1,
+        "position_engine": [
+          0,
+          -42,
+          299
+        ]
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          -300,
+          3,
+          -842
+        ],
+        "turretAngles": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "glowSize": [
+          52.0,
+          52.0,
+          134.0
+        ]
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          300,
+          3,
+          -842
+        ],
+        "turretAngles": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "glowSize": [
+          52.0,
+          52.0,
+          134.0
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "material": "hull_primary",
+        "diffuse": "textures/hull_standard_primary.png",
+        "normal": "textures/hull_normal.png",
+        "normalScale": 0.95,
+        "metallicSmoothness": "textures/hull_metallic.png",
+        "smoothness": 0.72,
+        "emission": "textures/hull_emission.png",
+        "emissionColor": [
+          0.16,
+          0.9,
+          0.28
+        ],
+        "emissionIntensity": 0.55,
+        "color": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "material": "hull_accent",
+        "diffuse": "textures/hull_standard_accent.png",
+        "normal": "textures/hull_normal.png",
+        "normalScale": 0.9,
+        "metallicSmoothness": "textures/hull_metallic.png",
+        "smoothness": 0.68,
+        "emission": "textures/hull_emission.png",
+        "emissionColor": [
+          0.16,
+          0.9,
+          0.28
+        ],
+        "emissionIntensity": 0.45,
+        "color": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "material": "hull_dark",
+        "diffuse": "textures/hull_dark_mech.png",
+        "normal": "textures/hull_normal.png",
+        "normalScale": 0.8,
+        "metallic": 0.3,
+        "smoothness": 0.28,
+        "color": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "material": "hull_bronze",
+        "diffuse": "textures/hull_bronze.png",
+        "normal": "textures/hull_normal.png",
+        "normalScale": 0.8,
+        "metallic": 0.42,
+        "smoothness": 0.46,
+        "color": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "material": "canopy",
+        "diffuse": "textures/canopy_green.png",
+        "emission": "textures/canopy_emit.png",
+        "emissionColor": [
+          0.18,
+          0.92,
+          0.28
+        ],
+        "emissionIntensity": 0.55,
+        "metallic": 0.18,
+        "smoothness": 0.68,
+        "color": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "material": "engine_core",
+        "color": [
+          0.18,
+          0.92,
+          0.3
+        ],
+        "metallic": 0,
+        "smoothness": 0.45,
+        "emissionColor": [
+          0.18,
+          0.95,
+          0.3
+        ],
+        "emissionIntensity": 0.9,
+        "engine": true,
+        "engineIdle": 0.65
+      },
+      {
+        "material": "nav_lights",
+        "color": [
+          0.16,
+          0.9,
+          0.28
+        ],
+        "metallic": 0,
+        "smoothness": 0.4,
+        "emissionColor": [
+          0.16,
+          0.92,
+          0.28
+        ],
+        "emissionIntensity": 0.65
+      }
+    ],
+    "skins": [
+      {
+        "id": "ancient_relic",
+        "name": {
+          "en": "Ancient Relic"
+        },
+        "materials": [
+          {
+            "material": "hull_primary",
+            "diffuse": "textures/hull_relic_primary.png",
+            "normal": "textures/hull_normal.png",
+            "metallicSmoothness": "textures/hull_metallic.png",
+            "emission": "textures/hull_emission.png",
+            "emissionColor": [
+              1,
+              0.74,
+              0.3
+            ],
+            "emissionIntensity": 1.4,
+            "color": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "material": "hull_accent",
+            "diffuse": "textures/hull_relic_accent.png",
+            "normal": "textures/hull_normal.png",
+            "metallicSmoothness": "textures/hull_metallic.png",
+            "emission": "textures/hull_emission.png",
+            "emissionColor": [
+              1,
+              0.74,
+              0.3
+            ],
+            "emissionIntensity": 1.15,
+            "color": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "material": "hull_dark",
+            "diffuse": "textures/hull_dark_mech.png",
+            "normal": "textures/hull_normal.png",
+            "color": [
+              0.95,
+              0.88,
+              0.78
+            ]
+          },
+          {
+            "material": "hull_bronze",
+            "diffuse": "textures/hull_bronze.png",
+            "normal": "textures/hull_normal.png",
+            "color": [
+              0.96,
+              0.88,
+              0.72
+            ]
+          },
+          {
+            "material": "canopy",
+            "diffuse": "textures/canopy_emit.png",
+            "emission": "textures/canopy_emit.png",
+            "color": [
+              0.85,
+              0.6,
+              0.2
+            ],
+            "emissionColor": [
+              1,
+              0.72,
+              0.28
+            ],
+            "emissionIntensity": 1.4
+          },
+          {
+            "material": "engine_core",
+            "color": [
+              1,
+              0.76,
+              0.3
+            ],
+            "emissionColor": [
+              1,
+              0.76,
+              0.3
+            ],
+            "emissionIntensity": 2.8
+          },
+          {
+            "material": "nav_lights",
+            "color": [
+              1,
+              0.8,
+              0.36
+            ],
+            "emissionColor": [
+              1,
+              0.8,
+              0.36
+            ],
+            "emissionIntensity": 2.2
+          }
+        ]
+      },
+      {
+        "id": "void_touched",
+        "name": {
+          "en": "Void-Touched"
+        },
+        "materials": [
+          {
+            "material": "hull_primary",
+            "diffuse": "textures/hull_void_primary.png",
+            "normal": "textures/hull_normal.png",
+            "metallicSmoothness": "textures/hull_metallic.png",
+            "emission": "textures/hull_emission.png",
+            "emissionColor": [
+              0.7,
+              0.38,
+              1
+            ],
+            "emissionIntensity": 1.6,
+            "color": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "material": "hull_accent",
+            "diffuse": "textures/hull_void_accent.png",
+            "normal": "textures/hull_normal.png",
+            "metallicSmoothness": "textures/hull_metallic.png",
+            "emission": "textures/hull_emission.png",
+            "emissionColor": [
+              0.7,
+              0.38,
+              1
+            ],
+            "emissionIntensity": 1.3,
+            "color": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "material": "hull_dark",
+            "diffuse": "textures/hull_dark_mech.png",
+            "normal": "textures/hull_normal.png",
+            "color": [
+              0.65,
+              0.62,
+              0.78
+            ]
+          },
+          {
+            "material": "hull_bronze",
+            "diffuse": "textures/hull_bronze.png",
+            "normal": "textures/hull_normal.png",
+            "color": [
+              0.46,
+              0.44,
+              0.56
+            ]
+          },
+          {
+            "material": "canopy",
+            "diffuse": "textures/canopy_emit.png",
+            "emission": "textures/canopy_emit.png",
+            "color": [
+              0.58,
+              0.24,
+              0.88
+            ],
+            "emissionColor": [
+              0.74,
+              0.36,
+              1
+            ],
+            "emissionIntensity": 1.55
+          },
+          {
+            "material": "engine_core",
+            "color": [
+              0.72,
+              0.38,
+              1
+            ],
+            "emissionColor": [
+              0.72,
+              0.38,
+              1
+            ],
+            "emissionIntensity": 2.8
+          },
+          {
+            "material": "nav_lights",
+            "color": [
+              0.76,
+              0.44,
+              1
+            ],
+            "emissionColor": [
+              0.76,
+              0.44,
+              1
+            ],
+            "emissionIntensity": 2.4
+          }
+        ]
+      }
+    ],
+    "weaponColors": true,
+    "available": "quest(grey_act2) >= 2",
+    "dealer": {
+      "chance": 100,
+      "systemRace": -1,
+      "minTechLevel": 8
+    },
+    "kaamoDealer": false,
+    "traffic": {
+      "weight": 0.6
+    },
+    "icon": "icons/vol_noor_vael.png"
+  },
+  {
+    "id": "vol_noor_korr",
+    "name": "Korr",
+    "description": "A precursor pocket fortress forged from solid Grey saucer armor. Trades speed and module versatility for massive hull integrity, quad outrigger cannons, twin bronze-rimmed missile batteries, and a dorsal defensive turret.",
+    "race": "grey",
+    "shipClass": "heavy_fighter",
+    "armor": 470,
+    "cargo": 60,
+    "handling": 72,
+    "price": 1550000,
+    "priceDefault": 2325000,
+    "slots": {
+      "primary": 4,
+      "secondary": 2,
+      "turret": 1,
+      "equipment": 8
+    },
+    "model": "models/vol_noor_korr.glb",
+    "modelLength": 1840,
+    "modelYaw": 0,
+    "hangarHeight": 185,
+    "cockpit": [
+      0,
+      151,
+      230
+    ],
+    "smoke": [
+      [
+        -368,
+        29,
+        -571
+      ],
+      [
+        368,
+        29,
+        -571
+      ],
+      [
+        -1179,
+        37,
+        -239
+      ],
+      [
+        1179,
+        37,
+        -239
+      ]
+    ],
+    "engineGlowRadius": 38,
+    "engineGlowColor": [
+      0.28,
+      1,
+      0.36
+    ],
+    "mounts": [
+      {
+        "slotType": 0,
+        "position_engine": [
+          -1227,
+          4,
+          859
+        ]
+      },
+      {
+        "slotType": 0,
+        "position_engine": [
+          -1131,
+          4,
+          859
+        ]
+      },
+      {
+        "slotType": 0,
+        "position_engine": [
+          1131,
+          4,
+          859
+        ]
+      },
+      {
+        "slotType": 0,
+        "position_engine": [
+          1227,
+          4,
+          859
+        ]
+      },
+      {
+        "slotType": 1,
+        "position_engine": [
+          -1179,
+          114,
+          479
+        ]
+      },
+      {
+        "slotType": 1,
+        "position_engine": [
+          1179,
+          114,
+          479
+        ]
+      },
+      {
+        "slotType": 2,
+        "position_engine": [
+          0,
+          157,
+          -272
+        ]
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          -396,
+          7,
+          -923
+        ],
+        "turretAngles": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "glowSize": [
+          58.0,
+          58.0,
+          142.0
+        ]
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          396,
+          7,
+          -923
+        ],
+        "turretAngles": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "glowSize": [
+          58.0,
+          58.0,
+          142.0
+        ]
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          -1179,
+          4,
+          -468
+        ],
+        "turretAngles": [
+          0.85,
+          0.85,
+          0.85
+        ],
+        "glowSize": [
+          46.0,
+          46.0,
+          120.0
+        ],
+        "glowShape": "hexagon"
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          1179,
+          4,
+          -468
+        ],
+        "turretAngles": [
+          0.85,
+          0.85,
+          0.85
+        ],
+        "glowSize": [
+          46.0,
+          46.0,
+          120.0
+        ],
+        "glowShape": "hexagon"
+      }
+    ],
+    "materials": [
+      {
+        "material": "hull_primary",
+        "diffuse": "textures/hull_standard_primary.png",
+        "normal": "textures/hull_normal.png",
+        "normalScale": 0.95,
+        "metallicSmoothness": "textures/hull_metallic.png",
+        "smoothness": 0.72,
+        "emission": "textures/hull_emission.png",
+        "emissionColor": [
+          0.16,
+          0.9,
+          0.28
+        ],
+        "emissionIntensity": 0.55,
+        "color": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "material": "hull_accent",
+        "diffuse": "textures/hull_standard_accent.png",
+        "normal": "textures/hull_normal.png",
+        "normalScale": 0.9,
+        "metallicSmoothness": "textures/hull_metallic.png",
+        "smoothness": 0.68,
+        "emission": "textures/hull_emission.png",
+        "emissionColor": [
+          0.16,
+          0.9,
+          0.28
+        ],
+        "emissionIntensity": 0.45,
+        "color": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "material": "hull_dark",
+        "diffuse": "textures/hull_dark_mech.png",
+        "normal": "textures/hull_normal.png",
+        "normalScale": 0.8,
+        "metallic": 0.3,
+        "smoothness": 0.28,
+        "color": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "material": "hull_bronze",
+        "diffuse": "textures/hull_bronze.png",
+        "normal": "textures/hull_normal.png",
+        "normalScale": 0.8,
+        "metallic": 0.42,
+        "smoothness": 0.46,
+        "color": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "material": "canopy",
+        "diffuse": "textures/canopy_green.png",
+        "emission": "textures/canopy_emit.png",
+        "emissionColor": [
+          0.18,
+          0.92,
+          0.28
+        ],
+        "emissionIntensity": 0.55,
+        "metallic": 0.18,
+        "smoothness": 0.68,
+        "color": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "material": "engine_core",
+        "color": [
+          0.18,
+          0.92,
+          0.3
+        ],
+        "metallic": 0,
+        "smoothness": 0.45,
+        "emissionColor": [
+          0.18,
+          0.95,
+          0.3
+        ],
+        "emissionIntensity": 0.9,
+        "engine": true,
+        "engineIdle": 0.65
+      },
+      {
+        "material": "nav_lights",
+        "color": [
+          0.16,
+          0.9,
+          0.28
+        ],
+        "metallic": 0,
+        "smoothness": 0.4,
+        "emissionColor": [
+          0.16,
+          0.92,
+          0.28
+        ],
+        "emissionIntensity": 0.65
+      }
+    ],
+    "skins": [
+      {
+        "id": "ancient_relic",
+        "name": {
+          "en": "Ancient Relic"
+        },
+        "materials": [
+          {
+            "material": "hull_primary",
+            "diffuse": "textures/hull_relic_primary.png",
+            "normal": "textures/hull_normal.png",
+            "metallicSmoothness": "textures/hull_metallic.png",
+            "emission": "textures/hull_emission.png",
+            "emissionColor": [
+              1,
+              0.74,
+              0.3
+            ],
+            "emissionIntensity": 1.4,
+            "color": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "material": "hull_accent",
+            "diffuse": "textures/hull_relic_accent.png",
+            "normal": "textures/hull_normal.png",
+            "metallicSmoothness": "textures/hull_metallic.png",
+            "emission": "textures/hull_emission.png",
+            "emissionColor": [
+              1,
+              0.74,
+              0.3
+            ],
+            "emissionIntensity": 1.15,
+            "color": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "material": "hull_dark",
+            "diffuse": "textures/hull_dark_mech.png",
+            "normal": "textures/hull_normal.png",
+            "color": [
+              0.95,
+              0.88,
+              0.78
+            ]
+          },
+          {
+            "material": "hull_bronze",
+            "diffuse": "textures/hull_bronze.png",
+            "normal": "textures/hull_normal.png",
+            "color": [
+              0.96,
+              0.88,
+              0.72
+            ]
+          },
+          {
+            "material": "canopy",
+            "diffuse": "textures/canopy_emit.png",
+            "emission": "textures/canopy_emit.png",
+            "color": [
+              0.85,
+              0.6,
+              0.2
+            ],
+            "emissionColor": [
+              1,
+              0.72,
+              0.28
+            ],
+            "emissionIntensity": 1.4
+          },
+          {
+            "material": "engine_core",
+            "color": [
+              1,
+              0.76,
+              0.3
+            ],
+            "emissionColor": [
+              1,
+              0.76,
+              0.3
+            ],
+            "emissionIntensity": 2.8
+          },
+          {
+            "material": "nav_lights",
+            "color": [
+              1,
+              0.8,
+              0.36
+            ],
+            "emissionColor": [
+              1,
+              0.8,
+              0.36
+            ],
+            "emissionIntensity": 2.2
+          }
+        ]
+      },
+      {
+        "id": "void_touched",
+        "name": {
+          "en": "Void-Touched"
+        },
+        "materials": [
+          {
+            "material": "hull_primary",
+            "diffuse": "textures/hull_void_primary.png",
+            "normal": "textures/hull_normal.png",
+            "metallicSmoothness": "textures/hull_metallic.png",
+            "emission": "textures/hull_emission.png",
+            "emissionColor": [
+              0.7,
+              0.38,
+              1
+            ],
+            "emissionIntensity": 1.6,
+            "color": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "material": "hull_accent",
+            "diffuse": "textures/hull_void_accent.png",
+            "normal": "textures/hull_normal.png",
+            "metallicSmoothness": "textures/hull_metallic.png",
+            "emission": "textures/hull_emission.png",
+            "emissionColor": [
+              0.7,
+              0.38,
+              1
+            ],
+            "emissionIntensity": 1.3,
+            "color": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "material": "hull_dark",
+            "diffuse": "textures/hull_dark_mech.png",
+            "normal": "textures/hull_normal.png",
+            "color": [
+              0.65,
+              0.62,
+              0.78
+            ]
+          },
+          {
+            "material": "hull_bronze",
+            "diffuse": "textures/hull_bronze.png",
+            "normal": "textures/hull_normal.png",
+            "color": [
+              0.46,
+              0.44,
+              0.56
+            ]
+          },
+          {
+            "material": "canopy",
+            "diffuse": "textures/canopy_emit.png",
+            "emission": "textures/canopy_emit.png",
+            "color": [
+              0.58,
+              0.24,
+              0.88
+            ],
+            "emissionColor": [
+              0.74,
+              0.36,
+              1
+            ],
+            "emissionIntensity": 1.55
+          },
+          {
+            "material": "engine_core",
+            "color": [
+              0.72,
+              0.38,
+              1
+            ],
+            "emissionColor": [
+              0.72,
+              0.38,
+              1
+            ],
+            "emissionIntensity": 2.8
+          },
+          {
+            "material": "nav_lights",
+            "color": [
+              0.76,
+              0.44,
+              1
+            ],
+            "emissionColor": [
+              0.76,
+              0.44,
+              1
+            ],
+            "emissionIntensity": 2.4
+          }
+        ]
+      }
+    ],
+    "weaponColors": true,
+    "available": "quest(grey_act3) >= 2",
+    "dealer": {
+      "chance": 100,
+      "systemRace": -1,
+      "minTechLevel": 8
+    },
+    "kaamoDealer": false,
+    "traffic": {
+      "weight": 0.35
+    },
+    "icon": "icons/vol_noor_korr.png",
+    "npcTurrets": [
+      180
+    ]
+  },
+  {
+    "id": "grey_crescent",
+    "name": "Ithar",
+    "description": "A light interceptor from the ancient Grey fleets. Engineer Ilnor upgraded its engine with drive data taken from the Nivelians. It is very fast and agile, but its thin armor makes it a poor choice for long fights.",
+    "race": "grey",
+    "shipClass": "interceptor",
+    "armor": 130,
+    "cargo": 30,
+    "handling": 155,
+    "price": 110000,
+    "priceDefault": 137500,
+    "slots": {
+      "primary": 2,
+      "secondary": 2,
+      "turret": 0,
+      "equipment": 6
+    },
+    "model": "models/grey_crescent.glb",
+    "icon": "icons/grey_crescent.png",
+    "modelLength": 1480,
+    "modelYaw": 0,
+    "hangarHeight": 165,
+    "cockpit": [
+      0,
+      62,
+      -35
+    ],
+    "smoke": [
+      [
+        -152,
+        2,
+        -706
+      ],
+      [
+        152,
+        2,
+        -706
+      ]
+    ],
+    "engineGlowColor": [
+      0.3,
+      1,
+      0.32
+    ],
+    "mounts": [
+      {
+        "slotType": 0,
+        "position_engine": [
+          -153,
+          -24,
+          740
+        ]
+      },
+      {
+        "slotType": 0,
+        "position_engine": [
+          153,
+          -24,
+          740
+        ]
+      },
+      {
+        "slotType": 1,
+        "position_engine": [
+          -194,
+          -38,
+          123
+        ]
+      },
+      {
+        "slotType": 1,
+        "position_engine": [
+          194,
+          -38,
+          123
+        ]
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          -152,
+          2,
+          -706
+        ],
+        "turretAngles": [
+          0.79,
+          0.79,
+          0.79
+        ],
+        "glowSize": [
+          49.0,
+          49.0,
+          134.0
+        ]
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          152,
+          2,
+          -706
+        ],
+        "turretAngles": [
+          0.79,
+          0.79,
+          0.79
+        ],
+        "glowSize": [
+          49.0,
+          49.0,
+          134.0
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "material": "engine_core",
+        "color": [
+          0.02,
+          0.1,
+          0.16
+        ],
+        "metallic": 0,
+        "smoothness": 0.5,
+        "emissionColor": [
+          0.2,
+          0.85,
+          1
+        ],
+        "emissionIntensity": 1.4,
+        "engine": true,
+        "engineIdle": 0.5
+      }
+    ],
+    "dealer": {
+      "chance": 100,
+      "systemRace": -1,
+      "minTechLevel": 8
+    },
+    "traffic": {
+      "weight": 0.5
+    },
+    "available": "quest(grey_salvage) >= 2"
+  },
+  {
+    "id": "grey_halo",
+    "name": "Thalor",
+    "description": "A Grey fighter with a ring-shaped hull. Thanks to Nivelian research data, all of its systems fit into the ring, which leaves room for nine equipment modules. It is a good choice for pilots who like to customize their ship.",
+    "race": "grey",
+    "shipClass": "light_fighter",
+    "armor": 190,
+    "cargo": 60,
+    "handling": 126,
+    "price": 265000,
+    "priceDefault": 331250,
+    "slots": {
+      "primary": 2,
+      "secondary": 2,
+      "turret": 0,
+      "equipment": 9
+    },
+    "model": "models/grey_halo.glb",
+    "icon": "icons/grey_halo.png",
+    "modelLength": 1700,
+    "modelYaw": 0,
+    "hangarHeight": 223,
+    "cockpit": [
+      0,
+      81,
+      26
+    ],
+    "smoke": [
+      [
+        0,
+        -21,
+        -796
+      ]
+    ],
+    "engineGlowColor": [
+      0.3,
+      1,
+      0.32
+    ],
+    "mounts": [
+      {
+        "slotType": 0,
+        "position_engine": [
+          -122,
+          -16,
+          850
+        ]
+      },
+      {
+        "slotType": 0,
+        "position_engine": [
+          122,
+          -16,
+          850
+        ]
+      },
+      {
+        "slotType": 1,
+        "position_engine": [
+          -717,
+          -31,
+          -19
+        ]
+      },
+      {
+        "slotType": 1,
+        "position_engine": [
+          717,
+          -31,
+          -19
+        ]
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          0,
+          -21,
+          -796
+        ],
+        "turretAngles": [
+          1.26,
+          1.26,
+          1.26
+        ],
+        "glowSize": [
+          78.0,
+          78.0,
+          214.0
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "material": "engine_core",
+        "color": [
+          0.02,
+          0.1,
+          0.16
+        ],
+        "metallic": 0,
+        "smoothness": 0.5,
+        "emissionColor": [
+          0.2,
+          0.85,
+          1
+        ],
+        "emissionIntensity": 1.4,
+        "engine": true,
+        "engineIdle": 0.5
+      }
+    ],
+    "dealer": {
+      "chance": 100,
+      "systemRace": -1,
+      "minTechLevel": 8
+    },
+    "traffic": {
+      "weight": 0.6
+    },
+    "available": "quest(grey_genoh) >= 2"
+  },
+  {
+    "id": "grey_carapace",
+    "name": "Dorrun",
+    "description": "A heavy Grey gunship powered by a prototype Nivelian core. It carries four primary weapons, two secondary weapons and a turret, and has plenty of room for cargo and equipment. It is slow to turn and should avoid fast interceptors.",
+    "race": "grey",
+    "shipClass": "heavy_fighter",
+    "armor": 260,
+    "cargo": 140,
+    "handling": 92,
+    "price": 950000,
+    "priceDefault": 1425000,
+    "slots": {
+      "primary": 4,
+      "secondary": 2,
+      "turret": 1,
+      "equipment": 10
+    },
+    "model": "models/grey_carapace.glb",
+    "icon": "icons/grey_carapace.png",
+    "modelLength": 1840,
+    "modelYaw": 0,
+    "hangarHeight": 265,
+    "cockpit": [
+      0,
+      129,
+      405
+    ],
+    "smoke": [
+      [
+        -360,
+        24,
+        -830
+      ],
+      [
+        360,
+        24,
+        -830
+      ],
+      [
+        -140,
+        41,
+        -884
+      ],
+      [
+        140,
+        41,
+        -884
+      ]
+    ],
+    "engineGlowColor": [
+      0.3,
+      1,
+      0.32
+    ],
+    "mounts": [
+      {
+        "slotType": 0,
+        "position_engine": [
+          -230,
+          20,
+          919
+        ]
+      },
+      {
+        "slotType": 0,
+        "position_engine": [
+          230,
+          20,
+          919
+        ]
+      },
+      {
+        "slotType": 0,
+        "position_engine": [
+          -387,
+          -18,
+          815
+        ]
+      },
+      {
+        "slotType": 0,
+        "position_engine": [
+          387,
+          -18,
+          815
+        ]
+      },
+      {
+        "slotType": 1,
+        "position_engine": [
+          -460,
+          -143,
+          200
+        ]
+      },
+      {
+        "slotType": 1,
+        "position_engine": [
+          460,
+          -143,
+          200
+        ]
+      },
+      {
+        "slotType": 2,
+        "position_engine": [
+          0,
+          162,
+          -307
+        ]
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          -360,
+          24,
+          -830
+        ],
+        "turretAngles": [
+          1.17,
+          1.17,
+          1.17
+        ],
+        "glowSize": [
+          73.0,
+          73.0,
+          199.0
+        ]
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          360,
+          24,
+          -830
+        ],
+        "turretAngles": [
+          1.17,
+          1.17,
+          1.17
+        ],
+        "glowSize": [
+          73.0,
+          73.0,
+          199.0
+        ]
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          -140,
+          41,
+          -884
+        ],
+        "turretAngles": [
+          0.84,
+          0.84,
+          0.84
+        ],
+        "glowSize": [
+          52.0,
+          52.0,
+          143.0
+        ]
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          140,
+          41,
+          -884
+        ],
+        "turretAngles": [
+          0.84,
+          0.84,
+          0.84
+        ],
+        "glowSize": [
+          52.0,
+          52.0,
+          143.0
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "material": "engine_core",
+        "color": [
+          0.02,
+          0.1,
+          0.16
+        ],
+        "metallic": 0,
+        "smoothness": 0.5,
+        "emissionColor": [
+          0.2,
+          0.85,
+          1
+        ],
+        "emissionIntensity": 1.4,
+        "engine": true,
+        "engineIdle": 0.5
+      }
+    ],
+    "dealer": {
+      "chance": 100,
+      "systemRace": -1,
+      "minTechLevel": 8
+    },
+    "traffic": {
+      "weight": 0.35
+    },
+    "available": "quest(grey_core) >= 2"
+  },
+  {
+    "id": "nivelian_battleship",
+    "name": "Nivelian Battleship",
+    "description": "The largest warship of the Nivelian fleet. Two shield generators protect its hull, and its main cannon draws its power from an exposed energy core.",
+    "race": 2,
+    "shipClass": "cruiser",
+    "armor": 5000,
+    "cargo": 500,
+    "handling": 60,
+    "price": 0,
+    "priceDefault": 0,
+    "slots": {
+      "primary": 0,
+      "secondary": 0,
+      "turret": 0,
+      "equipment": 0
+    },
+    "model": "models/nivelian_battleship.glb",
+    "icon": "icons/nivelian_battleship.png",
+    "modelLength": 47524,
+    "modelYaw": 0,
+    "explosionScale": 14,
+    "shieldedDamage": 0,
+    "traffic": {
+      "capital": "battleship",
+      "weight": 0
+    },
+    "mounts": [
+      {
+        "slotType": 3,
+        "position_engine": [
+          -5700,
+          -200,
+          -15758
+        ],
+        "turretAngles": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "glowColor": [
+          0.25,
+          0.65,
+          1.0
+        ],
+        "glowSize": [
+          794.0,
+          620.0,
+          2600.0
+        ],
+        "glowShape": "rounded"
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          5700,
+          -200,
+          -15758
+        ],
+        "turretAngles": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "glowColor": [
+          0.25,
+          0.65,
+          1.0
+        ],
+        "glowSize": [
+          794.0,
+          620.0,
+          2600.0
+        ],
+        "glowShape": "rounded"
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          -1920,
+          1520,
+          -23158
+        ],
+        "turretAngles": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "glowColor": [
+          0.25,
+          0.65,
+          1.0
+        ],
+        "glowSize": [
+          992.0,
+          818.0,
+          2600.0
+        ],
+        "glowShape": "rounded"
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          1920,
+          1520,
+          -23158
+        ],
+        "turretAngles": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "glowColor": [
+          0.25,
+          0.65,
+          1.0
+        ],
+        "glowSize": [
+          992.0,
+          818.0,
+          2600.0
+        ],
+        "glowShape": "rounded"
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          -1920,
+          -1720,
+          -22158
+        ],
+        "turretAngles": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "glowColor": [
+          0.25,
+          0.65,
+          1.0
+        ],
+        "glowSize": [
+          992.0,
+          769.0,
+          2600.0
+        ],
+        "glowShape": "rounded"
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          1920,
+          -1720,
+          -22158
+        ],
+        "turretAngles": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "glowColor": [
+          0.25,
+          0.65,
+          1.0
+        ],
+        "glowSize": [
+          992.0,
+          769.0,
+          2600.0
+        ],
+        "glowShape": "rounded"
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          -4100,
+          -100,
+          -20558
+        ],
+        "turretAngles": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "glowColor": [
+          0.25,
+          0.65,
+          1.0
+        ],
+        "glowSize": [
+          446.0,
+          930.0,
+          2600.0
+        ],
+        "glowShape": "rounded"
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          4100,
+          -100,
+          -20558
+        ],
+        "turretAngles": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "glowColor": [
+          0.25,
+          0.65,
+          1.0
+        ],
+        "glowSize": [
+          446.0,
+          930.0,
+          2600.0
+        ],
+        "glowShape": "rounded"
+      }
+    ]
+  },
+  {
+    "id": "nivelian_generator",
+    "name": "Nivelian Shield Generator",
+    "description": "A part of the Nivelian battleship.",
+    "race": 2,
+    "armor": 100,
+    "cargo": 0,
+    "handling": 60,
+    "price": 0,
+    "priceDefault": 0,
+    "slots": {
+      "primary": 2,
+      "secondary": 1,
+      "turret": 0,
+      "equipment": 0
+    },
+    "model": "models/nivelian_generator.glb",
+    "modelLength": 1337,
+    "modelYaw": 0,
+    "mounts": [
+      {
+        "slotType": 0,
+        "position_engine": [
+          -301,
+          574,
+          401
+        ]
+      },
+      {
+        "slotType": 0,
+        "position_engine": [
+          301,
+          574,
+          401
+        ]
+      },
+      {
+        "slotType": 1,
+        "position_engine": [
+          0,
+          316,
+          0
+        ]
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          0,
+          574,
+          -668
+        ],
+        "turretAngles": [
+          0.55,
+          0.55,
+          0.55
+        ],
+        "glowSize": [
+          65.0,
+          65.0,
+          56.5
+        ]
+      }
+    ],
+    "traffic": {
+      "weight": 0
+    },
+    "hangarHeight": 76,
+    "icon": "icons/nivelian_generator.png"
+  },
+  {
+    "id": "nivelian_core",
+    "name": "Nivelian Cannon Core",
+    "description": "A part of the Nivelian battleship.",
+    "race": 2,
+    "armor": 100,
+    "cargo": 0,
+    "handling": 60,
+    "price": 0,
+    "priceDefault": 0,
+    "slots": {
+      "primary": 2,
+      "secondary": 1,
+      "turret": 0,
+      "equipment": 0
+    },
+    "model": "models/nivelian_core.glb",
+    "modelLength": 2065,
+    "modelYaw": 0,
+    "mounts": [
+      {
+        "slotType": 0,
+        "position_engine": [
+          -259,
+          0,
+          620
+        ]
+      },
+      {
+        "slotType": 0,
+        "position_engine": [
+          259,
+          0,
+          620
+        ]
+      },
+      {
+        "slotType": 1,
+        "position_engine": [
+          0,
+          -231,
+          0
+        ]
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          0,
+          0,
+          -1032
+        ],
+        "turretAngles": [
+          0.55,
+          0.55,
+          0.55
+        ],
+        "glowSize": [
+          58.0,
+          58.0,
+          50.5
+        ]
+      }
+    ],
+    "traffic": {
+      "weight": 0
+    },
+    "hangarHeight": 581,
+    "icon": "icons/nivelian_core.png"
+  },
+  {
+    "id": "grey_patrol_solin",
+    "name": "Solin",
+    "description": "An armored precursor interceptor built around dense Grey saucer plating. Dual mandible needle cannons and twin stacked outboard ordnance pods hit hard for its price, though its compact hull leaves room for only five equipment modules.",
+    "race": "grey",
+    "shipClass": "interceptor",
+    "armor": 260,
+    "cargo": 30,
+    "handling": 138,
+    "price": 150000,
+    "priceDefault": 187500,
+    "slots": {
+      "primary": 2,
+      "secondary": 2,
+      "turret": 0,
+      "equipment": 5
+    },
+    "model": "models/vol_noor_solin.glb",
+    "modelLength": 1560,
+    "modelYaw": 0,
+    "hangarHeight": 165,
+    "cockpit": [
+      0,
+      93,
+      -301
+    ],
+    "smoke": [
+      [
+        -206,
+        16,
+        -578
+      ],
+      [
+        206,
+        16,
+        -578
+      ],
+      [
+        0,
+        30,
+        -510
+      ]
+    ],
+    "engineGlowRadius": 30,
+    "engineGlowColor": [
+      0.28,
+      1,
+      0.36
+    ],
+    "mounts": [
+      {
+        "slotType": 0,
+        "position_engine": [
+          -132,
+          1,
+          780
+        ]
+      },
+      {
+        "slotType": 0,
+        "position_engine": [
+          132,
+          1,
+          780
+        ]
+      },
+      {
+        "slotType": 1,
+        "position_engine": [
+          -613,
+          -3,
+          106
+        ]
+      },
+      {
+        "slotType": 1,
+        "position_engine": [
+          613,
+          -3,
+          106
+        ]
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          -224,
+          3,
+          -782
+        ],
+        "turretAngles": [
+          0.85,
+          0.85,
+          0.85
+        ],
+        "glowSize": [
+          46.0,
+          46.0,
+          124.0
+        ]
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          224,
+          3,
+          -782
+        ],
+        "turretAngles": [
+          0.85,
+          0.85,
+          0.85
+        ],
+        "glowSize": [
+          46.0,
+          46.0,
+          124.0
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "material": "hull_primary",
+        "diffuse": "textures/hull_standard_primary.png",
+        "normal": "textures/hull_normal.png",
+        "normalScale": 0.95,
+        "metallicSmoothness": "textures/hull_metallic.png",
+        "smoothness": 0.72,
+        "emission": "textures/hull_emission.png",
+        "emissionColor": [
+          0.16,
+          0.9,
+          0.28
+        ],
+        "emissionIntensity": 0.55,
+        "color": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "material": "hull_accent",
+        "diffuse": "textures/hull_standard_accent.png",
+        "normal": "textures/hull_normal.png",
+        "normalScale": 0.9,
+        "metallicSmoothness": "textures/hull_metallic.png",
+        "smoothness": 0.68,
+        "emission": "textures/hull_emission.png",
+        "emissionColor": [
+          0.16,
+          0.9,
+          0.28
+        ],
+        "emissionIntensity": 0.45,
+        "color": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "material": "hull_dark",
+        "diffuse": "textures/hull_dark_mech.png",
+        "normal": "textures/hull_normal.png",
+        "normalScale": 0.8,
+        "metallic": 0.3,
+        "smoothness": 0.28,
+        "color": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "material": "hull_bronze",
+        "diffuse": "textures/hull_bronze.png",
+        "normal": "textures/hull_normal.png",
+        "normalScale": 0.8,
+        "metallic": 0.42,
+        "smoothness": 0.46,
+        "color": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "material": "canopy",
+        "diffuse": "textures/canopy_green.png",
+        "emission": "textures/canopy_emit.png",
+        "emissionColor": [
+          0.18,
+          0.92,
+          0.28
+        ],
+        "emissionIntensity": 0.55,
+        "metallic": 0.18,
+        "smoothness": 0.68,
+        "color": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "material": "engine_core",
+        "color": [
+          0.18,
+          0.92,
+          0.3
+        ],
+        "metallic": 0,
+        "smoothness": 0.45,
+        "emissionColor": [
+          0.18,
+          0.95,
+          0.3
+        ],
+        "emissionIntensity": 0.9,
+        "engine": true,
+        "engineIdle": 0.65
+      },
+      {
+        "material": "nav_lights",
+        "color": [
+          0.16,
+          0.9,
+          0.28
+        ],
+        "metallic": 0,
+        "smoothness": 0.4,
+        "emissionColor": [
+          0.16,
+          0.92,
+          0.28
+        ],
+        "emissionIntensity": 0.65
+      }
+    ],
+    "skins": [
+      {
+        "id": "ancient_relic",
+        "name": {
+          "en": "Ancient Relic"
+        },
+        "materials": [
+          {
+            "material": "hull_primary",
+            "diffuse": "textures/hull_relic_primary.png",
+            "normal": "textures/hull_normal.png",
+            "metallicSmoothness": "textures/hull_metallic.png",
+            "emission": "textures/hull_emission.png",
+            "emissionColor": [
+              1,
+              0.74,
+              0.3
+            ],
+            "emissionIntensity": 1.4,
+            "color": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "material": "hull_accent",
+            "diffuse": "textures/hull_relic_accent.png",
+            "normal": "textures/hull_normal.png",
+            "metallicSmoothness": "textures/hull_metallic.png",
+            "emission": "textures/hull_emission.png",
+            "emissionColor": [
+              1,
+              0.74,
+              0.3
+            ],
+            "emissionIntensity": 1.15,
+            "color": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "material": "hull_dark",
+            "diffuse": "textures/hull_dark_mech.png",
+            "normal": "textures/hull_normal.png",
+            "color": [
+              0.95,
+              0.88,
+              0.78
+            ]
+          },
+          {
+            "material": "hull_bronze",
+            "diffuse": "textures/hull_bronze.png",
+            "normal": "textures/hull_normal.png",
+            "color": [
+              0.96,
+              0.88,
+              0.72
+            ]
+          },
+          {
+            "material": "canopy",
+            "diffuse": "textures/canopy_emit.png",
+            "emission": "textures/canopy_emit.png",
+            "color": [
+              0.85,
+              0.6,
+              0.2
+            ],
+            "emissionColor": [
+              1,
+              0.72,
+              0.28
+            ],
+            "emissionIntensity": 1.4
+          },
+          {
+            "material": "engine_core",
+            "color": [
+              1,
+              0.76,
+              0.3
+            ],
+            "emissionColor": [
+              1,
+              0.76,
+              0.3
+            ],
+            "emissionIntensity": 2.8
+          },
+          {
+            "material": "nav_lights",
+            "color": [
+              1,
+              0.8,
+              0.36
+            ],
+            "emissionColor": [
+              1,
+              0.8,
+              0.36
+            ],
+            "emissionIntensity": 2.2
+          }
+        ]
+      },
+      {
+        "id": "void_touched",
+        "name": {
+          "en": "Void-Touched"
+        },
+        "materials": [
+          {
+            "material": "hull_primary",
+            "diffuse": "textures/hull_void_primary.png",
+            "normal": "textures/hull_normal.png",
+            "metallicSmoothness": "textures/hull_metallic.png",
+            "emission": "textures/hull_emission.png",
+            "emissionColor": [
+              0.7,
+              0.38,
+              1
+            ],
+            "emissionIntensity": 1.6,
+            "color": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "material": "hull_accent",
+            "diffuse": "textures/hull_void_accent.png",
+            "normal": "textures/hull_normal.png",
+            "metallicSmoothness": "textures/hull_metallic.png",
+            "emission": "textures/hull_emission.png",
+            "emissionColor": [
+              0.7,
+              0.38,
+              1
+            ],
+            "emissionIntensity": 1.3,
+            "color": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "material": "hull_dark",
+            "diffuse": "textures/hull_dark_mech.png",
+            "normal": "textures/hull_normal.png",
+            "color": [
+              0.65,
+              0.62,
+              0.78
+            ]
+          },
+          {
+            "material": "hull_bronze",
+            "diffuse": "textures/hull_bronze.png",
+            "normal": "textures/hull_normal.png",
+            "color": [
+              0.46,
+              0.44,
+              0.56
+            ]
+          },
+          {
+            "material": "canopy",
+            "diffuse": "textures/canopy_emit.png",
+            "emission": "textures/canopy_emit.png",
+            "color": [
+              0.58,
+              0.24,
+              0.88
+            ],
+            "emissionColor": [
+              0.74,
+              0.36,
+              1
+            ],
+            "emissionIntensity": 1.55
+          },
+          {
+            "material": "engine_core",
+            "color": [
+              0.72,
+              0.38,
+              1
+            ],
+            "emissionColor": [
+              0.72,
+              0.38,
+              1
+            ],
+            "emissionIntensity": 2.8
+          },
+          {
+            "material": "nav_lights",
+            "color": [
+              0.76,
+              0.44,
+              1
+            ],
+            "emissionColor": [
+              0.76,
+              0.44,
+              1
+            ],
+            "emissionIntensity": 2.4
+          }
+        ]
+      }
+    ],
+    "weaponColors": true,
+    "traffic": {
+      "weight": 0.02
+    },
+    "icon": "icons/vol_noor_solin.png"
+  },
+  {
+    "id": "grey_patrol_ithar",
+    "name": "Ithar",
+    "description": "A light interceptor from the ancient Grey fleets. Engineer Ilnor upgraded its engine with drive data taken from the Nivelians. It is very fast and agile, but its thin armor makes it a poor choice for long fights.",
+    "race": "grey",
+    "shipClass": "interceptor",
+    "armor": 130,
+    "cargo": 30,
+    "handling": 155,
+    "price": 110000,
+    "priceDefault": 137500,
+    "slots": {
+      "primary": 2,
+      "secondary": 2,
+      "turret": 0,
+      "equipment": 6
+    },
+    "model": "models/grey_crescent.glb",
+    "icon": "icons/grey_crescent.png",
+    "modelLength": 1480,
+    "modelYaw": 0,
+    "hangarHeight": 165,
+    "cockpit": [
+      0,
+      62,
+      -35
+    ],
+    "smoke": [
+      [
+        -152,
+        2,
+        -706
+      ],
+      [
+        152,
+        2,
+        -706
+      ]
+    ],
+    "engineGlowColor": [
+      0.3,
+      1,
+      0.32
+    ],
+    "mounts": [
+      {
+        "slotType": 0,
+        "position_engine": [
+          -153,
+          -24,
+          740
+        ]
+      },
+      {
+        "slotType": 0,
+        "position_engine": [
+          153,
+          -24,
+          740
+        ]
+      },
+      {
+        "slotType": 1,
+        "position_engine": [
+          -194,
+          -38,
+          123
+        ]
+      },
+      {
+        "slotType": 1,
+        "position_engine": [
+          194,
+          -38,
+          123
+        ]
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          -152,
+          2,
+          -706
+        ],
+        "turretAngles": [
+          0.79,
+          0.79,
+          0.79
+        ],
+        "glowSize": [
+          49.0,
+          49.0,
+          134.0
+        ]
+      },
+      {
+        "slotType": 3,
+        "position_engine": [
+          152,
+          2,
+          -706
+        ],
+        "turretAngles": [
+          0.79,
+          0.79,
+          0.79
+        ],
+        "glowSize": [
+          49.0,
+          49.0,
+          134.0
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "material": "engine_core",
+        "color": [
+          0.02,
+          0.1,
+          0.16
+        ],
+        "metallic": 0,
+        "smoothness": 0.5,
+        "emissionColor": [
+          0.2,
+          0.85,
+          1
+        ],
+        "emissionIntensity": 1.4,
+        "engine": true,
+        "engineIdle": 0.5
+      }
+    ],
+    "traffic": {
+      "weight": 0.02
+    }
+  }
+]

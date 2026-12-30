@@ -1,0 +1,195 @@
+{
+  "format": "gof2mission",
+  "kind": "mission",
+  "title": "The Grey Delegation",
+  "client": "Khador as Envoy Vaelor",
+  "offer": "Pilot, my people seek peaceful admission into the Mido Confederation, and our diplomatic convoy is inbound to Kallsta Omba. Nivelian interceptors intend to silence us before the talks begin. Escort our delegation through Eanya orbit and I will grant you access to our hidden refuge in Oren. You may also buy one of our Vol Noor Solin fighters.",
+  "stations": [
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "chance": 100,
+  "startsWhen": "won(main)",
+  "once": true,
+  "reward": 65000,
+  "steps": [
+    {
+      "type": "dialog",
+      "pages": [
+        {
+          "speaker": "Khador as Envoy Vaelor",
+          "text": "You are Keith T. Maxwell, the pilot who ended the Void threat. My delegation carries Mido Confederation charter seals bound for Kallsta Omba."
+        },
+        {
+          "speaker": "player",
+          "text": "A Grey diplomatic mission? I didn't think your people dealt with the rest of the galaxy."
+        },
+        {
+          "speaker": "Khador as Envoy Vaelor",
+          "text": "We have little choice. The Nivelian Republic will do anything to stop this alliance. Launch to Kallsta Omba orbit and cover our shuttle when their ambush springs."
+        }
+      ],
+      "pos": [
+        0.0,
+        110.0
+      ]
+    },
+    {
+      "type": "goto",
+      "station": 20,
+      "dock": false,
+      "objective": "Meet the Grey delegation in orbit of Kallsta Omba",
+      "pos": [
+        0.0,
+        258.0
+      ]
+    },
+    {
+      "type": "radio",
+      "speaker": "Khador as Envoy Vaelor",
+      "text": "Maxwell! Nivelian interceptors just dropped out of jump near Kallsta Omba. Our escort Solins are engaging. Please help us!",
+      "pos": [
+        0.0,
+        384.0
+      ]
+    },
+    {
+      "type": "spawn",
+      "ship": "vol_noor_fighters:vol_noor_solin",
+      "count": 2,
+      "race": "",
+      "behaviour": "friendly",
+      "name": "Grey Escort",
+      "pos": [
+        0.0,
+        532.0
+      ]
+    },
+    {
+      "type": "fight",
+      "station": 20,
+      "name": "Nivelian Ambush",
+      "quiet": true,
+      "objective": "Destroy the Nivelian ambush force",
+      "ships": [
+        {
+          "ship": 18,
+          "count": 3,
+          "race": "nivelian",
+          "behaviour": "enemy"
+        },
+        {
+          "ship": 4,
+          "count": 2,
+          "race": "nivelian",
+          "behaviour": "enemy"
+        }
+      ],
+      "pos": [
+        0.0,
+        746.0
+      ]
+    },
+    {
+      "type": "standing",
+      "race": "nivelian",
+      "amount": -15,
+      "pos": [
+        0.0,
+        872.0
+      ]
+    },
+    {
+      "type": "standing",
+      "race": "vol_noor_fighters:grey",
+      "amount": 20,
+      "pos": [
+        0.0,
+        1042.0
+      ]
+    },
+    {
+      "type": "checkpoint",
+      "name": "ambush_cleared",
+      "pos": [
+        0.0,
+        1212.0
+      ]
+    },
+    {
+      "type": "radio",
+      "speaker": "Khador as Envoy Vaelor",
+      "text": "The ambush is broken. I am transmitting jumpgate coordinates to Oren, our hidden refuge beyond Eanya. Dock at Kallsta Omba and we will finalize the charter.",
+      "pos": [
+        0.0,
+        1338.0
+      ]
+    },
+    {
+      "type": "system",
+      "system": "vol_noor_fighters:oren",
+      "action": "show",
+      "pos": [
+        0.0,
+        1486.0
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Oren System Revealed",
+      "subtitle": "Jumpgate route open from Eanya",
+      "seconds": 5,
+      "pos": [
+        0.0,
+        1634.0
+      ]
+    },
+    {
+      "type": "goto",
+      "station": 20,
+      "dock": true,
+      "objective": "Return to Kallsta Omba to debrief with Envoy Vaelor",
+      "pos": [
+        0.0,
+        1804.0
+      ]
+    },
+    {
+      "type": "dialog",
+      "pages": [
+        {
+          "speaker": "Khador as Envoy Vaelor",
+          "text": "The Mido Confederation has accepted our envoy into provisional talks. You have earned the trust of the Grey."
+        },
+        {
+          "speaker": "Khador as Envoy Vaelor",
+          "text": "I have authorized release of the Vol Noor Solin interceptor. You can reach Sanctuary through the new gate to Oren. Please speak to Engineer Ilnor when you get there. He wants to know more about the ships that attacked us."
+        },
+        {
+          "speaker": "player",
+          "text": "I'll head to Oren as soon as I'm resupplied."
+        }
+      ],
+      "pos": [
+        0.0,
+        1930.0
+      ]
+    },
+    {
+      "type": "complete",
+      "pos": [
+        0.0,
+        2078.0
+      ]
+    }
+  ],
+  "startPos": [
+    0.0,
+    0.0
+  ],
+  "values": [],
+  "variables": []
+}

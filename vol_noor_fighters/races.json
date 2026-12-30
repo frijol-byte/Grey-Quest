@@ -1,0 +1,25 @@
+[
+  {
+    "id": "grey",
+    "name": "Grey",
+    "description": "An ancient, enigmatic precursor species whose dense, saucer-hulled craft outlasted the early Vossk Wars. Rarely seen in person, their relic designs prize solid hull integrity over modular expansion.",
+    "icon": "icons/race_grey.png",
+    "color": [
+      0.44,
+      0.76,
+      0.84
+    ],
+    "look": "vossk",
+    "standing": 0,
+    "hostile": false,
+    "diplomats": true,
+    "visitor": "models/grey_visitor.glb",
+    "visitorScale": 14,
+    "relations": {
+      "midorian": "friend",
+      "nivelian": "enemy",
+      "pirates": "enemy",
+      "void": "enemy"
+    }
+  }
+]
